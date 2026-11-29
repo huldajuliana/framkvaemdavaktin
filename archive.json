@@ -32454,5 +32454,68 @@
   "tsort": "",
   "first_seen": "2026-11-29T17:25:12.905281+00:00",
   "id": 4
+ },
+ "0b3c9a8b2dfa6521": {
+  "region": "Austurland",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "mbl.is – innlent",
+  "date": "2026-11-29",
+  "url": "https://www.mbl.is/frettir/innlent/2026/11/29/baendur_og_bjorgun_undir_sama_thaki/",
+  "title": "Bændur og björgun undir sama þaki",
+  "sum": "Tveir stórir og sívalir korngeymar risu síðsumars rétt við byggingar Vegagerðarinnar í Fellabæ norðan Egilsstaða. Rak þá margan Héraðsbúann í rogastans en nú er að komast mynd á húsið sem verður við hlið silfruðu sílóanna og hýsir bæði korn",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-11-29T21:10:22.974773+00:00",
+  "id": 1
+ },
+ "a4f1b4a291ade8a4": {
+  "region": "Landið allt",
+  "type": "Atvinna",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Í byggingu",
+  "src": "Vísir – allt",
+  "date": "2026-11-29",
+  "url": "https://www.visir.is/g/20262969986d/hreinskilinn-ferdamadur-radleggur-folki-ad-fara-vel-yfir-reikninginn-a-islandi",
+  "title": "Hrein­skilinn ferða­maður ráð­leggur fólki að fara vel yfir reikninginn á Ís­landi",
+  "sum": "Bandarískur ferðamaður sem dvaldi nýverið á Íslandi ásamt fjölskyldu sinni ber landinu almennt góða söguna en biður landa sína um að vara sig á ákveðnum hlutum. Hann segir farir sínar ekki sléttar eftir dvöl á íslenskum hótelum og mælir ein",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-11-29T21:10:22.974773+00:00",
+  "id": 2
+ },
+ "82516e1feea18a26": {
+  "region": "Höfuðborgarsvæðið",
+  "type": "Íbúðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Útboð",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-11-29",
+  "url": "https://byggingar.is/gardabaer-bydur-ut-umfangsmikla-gatnagerd-og-lagnir-i-hnodraholti/?utm_source=rss&utm_medium=rss&utm_campaign=gardabaer-bydur-ut-umfangsmikla-gatnagerd-og-lagnir-i-hnodraholti",
+  "title": "04.12.2026 Garðabær býður út umfangsmikla gatnagerð og lagnir í Hnoðraholti",
+  "sum": "Garðabær býður út umfangsmikla gatnagerð og lagnir í Hnoðraholti Garðabær hefur auglýst eftir tilboðum í gatnagerð og lagnavinnu vegna uppbyggingar nýs íbúðahverfis í Hnoðraholti suður – Háholti. Um er að ræða umfangsmikla innviðauppbygging",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-11-29T21:10:22.974773+00:00",
+  "id": 3
  }
 }
