@@ -32370,5 +32370,89 @@
   "tsort": "",
   "first_seen": "2026-11-28T17:21:00.218112+00:00",
   "id": 3
+ },
+ "5e260f79f8e17a0b": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "RÚV – fréttir",
+  "date": "2026-11-29",
+  "url": "https://www.ruv.is/frettir/innlent/2026-11-29-nordurorka-leitar-hagraedingarleida-493773/",
+  "title": "Norðurorka leitar hagræðingarleiða",
+  "sum": "Norðurorka frestar framkvæmdum við heitavatnsborholu og leitar leiða til hagræðingar eftir að fallið var frá fyrirhugaðri sjö prósenta gjaldskrárhækkun. Forstjóri segir frestunina óheppilega í ljósi vaxandi eftirspurnar eftir heitu vatni.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-11-29T17:25:12.905281+00:00",
+  "id": 1
+ },
+ "e4e67d87c77a8ba9": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "RÚV – fréttir",
+  "date": "2026-11-29",
+  "url": "https://www.ruv.is/frettir/erlent/2026-11-29-ruanda-vedjar-a-formulu-1-493646/",
+  "title": "Rúanda veðjar á Formúlu 1",
+  "sum": "Stjórnvöld í Rúanda skipuleggja kostnaðarsamar framkvæmdir á Formúlubraut nærri höfuðborginni Kigali. Áformin vekja spurningar um kostnað, íþróttaþvott og ávinning almennings.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-11-29T17:25:12.905281+00:00",
+  "id": 2
+ },
+ "cff687f69267322c": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "20 km",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Útboð",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-11-29",
+  "url": "https://byggingar.is/orkubu-vestfjarda-bydur-ut-mannvirkjagerd-vegna-kvislatunguvirkjunar/?utm_source=rss&utm_medium=rss&utm_campaign=orkubu-vestfjarda-bydur-ut-mannvirkjagerd-vegna-kvislatunguvirkjunar",
+  "title": "21.01.2027 Orkubú Vestfjarða býður út mannvirkjagerð vegna Kvíslatunguvirkjunar",
+  "sum": "Orkubú Vestfjarða býður út mannvirkjagerð vegna Kvíslatunguvirkjunar Orkubú Vestfjarða ohf. hefur auglýst eftir tilboðum í umfangsmiklar framkvæmdir við mannvirkjagerð vegna Kvíslatunguvirkjunar í Selárdal í Steingrímsfirði, um 20 km frá Hó",
+  "tender": "",
+  "start": "2027",
+  "end": "2029",
+  "tsort": "2027-01",
+  "first_seen": "2026-11-29T17:25:12.905281+00:00",
+  "id": 3
+ },
+ "e8d170c71ce8fea7": {
+  "region": "Austurland",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Útboð",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-11-29",
+  "url": "https://byggingar.is/mulathing-samthykkir-ad-bjoda-staekkun-seydisfjardarskola-ut-ad-nyju/?utm_source=rss&utm_medium=rss&utm_campaign=mulathing-samthykkir-ad-bjoda-staekkun-seydisfjardarskola-ut-ad-nyju",
+  "title": "Múlaþing samþykkir að bjóða stækkun Seyðisfjarðarskóla út að nýju",
+  "sum": "Múlaþing samþykkir að bjóða stækkun Seyðisfjarðarskóla út að nýju Umhverfis- og framkvæmdaráð Múlaþings samþykkti á fundi sínum þann 23. nóvember 2026 að bjóða framkvæmdir við stækkun Seyðisfjarðarskóla út að nýju í kjölfar endurskoðunar á ",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-11-29T17:25:12.905281+00:00",
+  "id": 4
  }
 }
