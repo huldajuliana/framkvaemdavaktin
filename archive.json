@@ -32517,5 +32517,194 @@
   "tsort": "",
   "first_seen": "2026-11-29T21:10:22.974773+00:00",
   "id": 3
+ },
+ "158384cf7a794391": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "mbl.is – viðskipti",
+  "date": "2026-11-30",
+  "url": "https://www.mbl.is/vidskipti/frettir/2026/11/30/brynja_lagdi_til_ordalag_um_starfslok_hardar/",
+  "title": "Brynja lagði til orðalag um starfslok Harðar",
+  "sum": "Brynja Baldursdóttir, stjórnarformaður Landsvirkjunar, lagði til orðalag málsgreinar um aðdraganda afsagnar Harðar Arnarsonar í fundargerð fjármála- og efnahagsráðuneytisins.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-11-30T21:57:04.158738+00:00",
+  "id": 1
+ },
+ "603ca173c543224f": {
+  "region": "Landið allt",
+  "type": "Íbúðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "Vísir – allt",
+  "date": "2026-11-30",
+  "url": "https://www.visir.is/g/20262970182d/ibudaverd-gaeti-laekkad-til-muna",
+  "title": "Í­búða­verð gæti lækkað til muna",
+  "sum": "Prófessor í hagfræði segir lægri leiguvísitölu meðal teikna um að íbúðaverð muni lækka til muna. Þegar séu vertakar að lækka ásett verð og hrannist nýjar íbúðir upp.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-11-30T21:57:04.158738+00:00",
+  "id": 2
+ },
+ "a0c48e5671015d8f": {
+  "region": "Suðurland",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Útboð",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-11-30",
+  "url": "https://byggingar.is/vestmannaeyjar-stytting-a-horgaeyrargardi-og-dypkun-2026/?utm_source=rss&utm_medium=rss&utm_campaign=vestmannaeyjar-stytting-a-horgaeyrargardi-og-dypkun-2026",
+  "title": "22.12.2026 Vestmannaeyjar – Stytting á Hörgaeyrargarði og dýpkun 2026",
+  "sum": "Vestmannaeyjar – Stytting á Hörgaeyrargarði og dýpkun 2026 Hafnarstjórn Vestmannaeyja óskar eftir tilboðum í verkið „Vestmannaeyjar, stytting á Hörgaeyrargarði og dýpkun 2026“. Um er að ræða umfangsmiklar hafnarframkvæmdir við innsiglinguna",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-11-30T21:57:04.158738+00:00",
+  "id": 3
+ },
+ "bb94585bbf4cf230": {
+  "region": "Norðurland eystra",
+  "type": "Atvinna",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Í byggingu",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-11-30",
+  "url": "https://byggingar.is/nyir-eigendur-vilja-staekka-luxushotel-og-opna-a-naesta-ari/?utm_source=rss&utm_medium=rss&utm_campaign=nyir-eigendur-vilja-staekka-luxushotel-og-opna-a-naesta-ari",
+  "title": "Nýir eigendur vilja stækka lúxushótel og opna á næsta ári",
+  "sum": "Nýir eigendur vilja stækka lúxushótel og opna á næsta ári Hótel við Grenivík, sem hefur verið í byggingu í um fjögur ár, er loksins á lokametrunum. Nýir eigendur vilja stækka það og opna fyrir gestum á næsta ári. Stefnt er að því að opna lú",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-11-30T21:57:04.158738+00:00",
+  "id": 4
+ },
+ "11aa259f23e7d2cb": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Útboð",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-11-30",
+  "url": "https://byggingar.is/nyr-afangi-borgarlinu-vid-laugaveg-hefst-eftir-aramot/?utm_source=rss&utm_medium=rss&utm_campaign=nyr-afangi-borgarlinu-vid-laugaveg-hefst-eftir-aramot",
+  "title": "Nýr áfangi Borgarlínu við Laugaveg hefst eftir áramót",
+  "sum": "Nýr áfangi Borgarlínu við Laugaveg hefst eftir áramót Framkvæmdir við næsta áfanga uppbyggingar Borgarlínu á Laugavegi, frá Katrínartúni að Bolholti, hefjast í byrjun árs 2027. Verkið var boðið út í september sl. og er gert ráð fyrir að ver",
+  "tender": "",
+  "start": "2027",
+  "end": "",
+  "tsort": "2027-01",
+  "first_seen": "2026-11-30T21:57:04.158738+00:00",
+  "id": 5
+ },
+ "d63361c5e92ec14a": {
+  "region": "Höfuðborgarsvæðið",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "4.400 m²",
+  "verk": [
+   "Ístak"
+  ],
+  "status": "Verklok",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-11-30",
+  "url": "https://byggingar.is/framkvaemdum-vid-4-400-fermetra-staekkun-grensasdeildar-lokid/?utm_source=rss&utm_medium=rss&utm_campaign=framkvaemdum-vid-4-400-fermetra-staekkun-grensasdeildar-lokid",
+  "title": "Framkvæmdum við 4.400 fermetra stækkun Grensásdeildar lokið",
+  "sum": "Framkvæmdum við 4.400 fermetra stækkun Grensásdeildar lokið Byggingarframkvæmdum við stækkun Grensásdeildar Landspítala er nú lokið. Fram undan er uppsetning tækja og sérhæfðs búnaðar ásamt lokafrágangi lóðar við nýbygginguna. Nýr Landspíta",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-11-30T21:57:04.158738+00:00",
+  "id": 6
+ },
+ "93128ce4409332b8": {
+  "region": "Höfuðborgarsvæðið",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "ÞG verk"
+  ],
+  "status": "Útboð",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-11-30",
+  "url": "https://byggingar.is/hafna-krofu-um-stodvun-utbods-vegna-hjukrunarheimilis/?utm_source=rss&utm_medium=rss&utm_campaign=hafna-krofu-um-stodvun-utbods-vegna-hjukrunarheimilis",
+  "title": "Hafna kröfu um stöðvun útboðs vegna hjúkrunarheimilis",
+  "sum": "Hafna kröfu um stöðvun útboðs vegna hjúkrunarheimilis Kærunefnd útboðsmála hefur hafnað kröfu ÞG verktaka ehf. um að innkaupaferli Garðabæjar vegna uppbyggingar nýs hjúkrunarheimilis og þjónustumiðstöðvar í Vetrarmýri verði stöðvað um stund",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-11-30T21:57:04.158738+00:00",
+  "id": 7
+ },
+ "920612e286309cd9": {
+  "region": "Vestfirðir",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Vegagerðin (verkkaupi)"
+  ],
+  "status": "Verklok",
+  "src": "Bæjarins besta – Vestfirðir",
+  "date": "2026-11-30",
+  "url": "https://bb.is/2026/11/vegagerdin-samkeppnisvidraedum-lokid/",
+  "title": "Vegagerðin: samkeppnisviðræðum lokið",
+  "sum": "Vegagerðin greindi frá því á föstudaginn að samkeppnisviðræðum við þá tvo verktaka sem buðu í gerð brúar yfir Djúpafjörð í Gufudalssveit væri lokið. Óskað hefur verið eftir nýjum tilboðum frá þeim báðum. Stefnt er að því að tilboð verði opn",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-11-30T21:57:04.158738+00:00",
+  "id": 8
+ },
+ "fd7ccbc5a50bafae": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "Norðurþing – fréttir",
+  "date": "2026-11-30",
+  "url": "https://www.nordurthing.is/is/frettir/tillaga-ad-breytingu-deiliskipulags-idnadarsvaedisins-a-bakka-1-afangi",
+  "title": "Tillaga að breytingu deiliskipulags iðnaðarsvæðisins á Bakka 1. áfangi",
+  "sum": "Tillaga að breytingu deiliskipulags iðnaðarsvæðisins á Bakka 1. áfangi",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-11-30T21:57:04.158738+00:00",
+  "id": 9
  }
 }
