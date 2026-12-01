@@ -32706,5 +32706,47 @@
   "tsort": "",
   "first_seen": "2026-11-30T21:57:04.158738+00:00",
   "id": 9
+ },
+ "31cd5122d3cd7e26": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "mbl.is – innlent",
+  "date": "2026-11-30",
+  "url": "https://www.mbl.is/frettir/innlent/2026/11/30/enn_verdur_bid_eftir_graenni_byggingu/",
+  "title": "Enn verður bið eftir „grænni“ byggingu",
+  "sum": "Enn verður bið á því að framkvæmdir við bygginguna hefjist. Það gæti dregist til ársins 2030.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-01T03:35:32.291396+00:00",
+  "id": 1
+ },
+ "371d387b48cd6307": {
+  "region": "Suðurland",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "mbl.is – innlent",
+  "date": "2026-11-30",
+  "url": "https://www.mbl.is/frettir/innlent/2026/11/30/ibuar_a_hofn_kjosa_um_nyjan_midbae/",
+  "title": "Íbúar á Höfn kjósa um nýjan miðbæ",
+  "sum": "Dagna 5. til 15. desember kjósa íbúar Hafnar í Hornafirði um áform fasteignaþróunarfélagsins Landsbyggðar um uppbyggingu á hafnarsvæðinu í bænum. Fyrirmyndin er margrómuð uppbygging á Selfossi.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-01T03:35:32.291396+00:00",
+  "id": 2
  }
 }
