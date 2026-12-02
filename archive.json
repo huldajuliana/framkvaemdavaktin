@@ -32748,5 +32748,194 @@
   "tsort": "",
   "first_seen": "2026-12-01T03:35:32.291396+00:00",
   "id": 2
+ },
+ "ff18b8125b7e0143": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "Vísir – allt",
+  "date": "2026-12-01",
+  "url": "https://www.visir.is/g/20262970763d/idnnam-sem-bru-milli-starfa-a-timum-gervigreindar",
+  "title": "Iðn­nám sem brú milli starfa á tímum gervi­greindar",
+  "sum": "Á næstu árum mun fjöldi Íslendinga upplifa á eigin skinni að starfið sem þeir menntuðu sig til er að breytast svo mikið að það hverfur í núverandi mynd.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-02T06:31:24.118680+00:00",
+  "id": 3
+ },
+ "a84b85c0533f5fde": {
+  "region": "Landið allt",
+  "type": "Íbúðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Í byggingu",
+  "src": "Vísir – allt",
+  "date": "2026-12-01",
+  "url": "https://www.visir.is/g/20262970770d/keyptu-draumakommunu-a-156-milljonir",
+  "title": "Keyptu „draumakommúnu“ á 156 milljónir",
+  "sum": "Fyrrverandi mágkonurnar Arndís Anna Kristínardóttir Gunnarsdóttir og Inga Auðbjörg Straumland hafa keypt raðhús að Hrísateig 32 í Laugardalnum á 156 milljónir króna. Fyrr á árinu seldu þær íbúðir við Barónsstíg og Rauðalæk til að geta fjárf",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-02T06:31:24.118680+00:00",
+  "id": 4
+ },
+ "52c1355fa9a8bc1d": {
+  "region": "Höfuðborgarsvæðið",
+  "type": "Íbúðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "RÚV – fréttir",
+  "date": "2026-12-01",
+  "url": "https://www.ruv.is/frettir/innlent/2026-12-01-frakkastigur-1-verdlaunadur-fyrir-framurskarandi-hringrasarlausn-494674/",
+  "title": "Frakkastígur 1 verðlaunaður fyrir framúrskarandi hringrásarlausn",
+  "sum": "Bláskelin féll IÐU fasteignaþróun í skaut fyrir hönnun og byggingu fjölbýlishússins Frakkastígs 1 í Reykjavík. Viðurkenningin, sem veitt er fyrir framúrskarandi hringrásarlausnir, var veitt við hátíðlega athöfn í dag.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-02T06:31:24.118680+00:00",
+  "id": 5
+ },
+ "76e037934c26ec84": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Útboð",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-02",
+  "url": "https://byggingar.is/hedinn-laegstbjodandi-i-vidgerdir-a-leidiskoflum-hja-landsvirkjun/?utm_source=rss&utm_medium=rss&utm_campaign=hedinn-laegstbjodandi-i-vidgerdir-a-leidiskoflum-hja-landsvirkjun",
+  "title": "Héðinn lægstbjóðandi í viðgerðir á leiðiskóflum hjá Landsvirkjun",
+  "sum": "Héðinn lægstbjóðandi í viðgerðir á leiðiskóflum hjá Landsvirkjun Tilboð voru opnuð mánudaginn 30. nóvember 2026 í útboð Landsvirkjunar vegna viðgerða á leiðiskóflum í Kröflustöð. Alls bárust þrjú tilboð í verkið. Héðinn hf. átti lægsta tilb",
+  "tender": "30. nóvember 2026",
+  "start": "",
+  "end": "",
+  "tsort": "2026-11",
+  "first_seen": "2026-12-02T06:31:24.118680+00:00",
+  "id": 1
+ },
+ "ceeed11bac3de07f": {
+  "region": "Höfuðborgarsvæðið",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Verklok",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-02",
+  "url": "https://byggingar.is/afltak-ehf-lykur-endurbotum-a-varmarskola-i-mosfellsbae/?utm_source=rss&utm_medium=rss&utm_campaign=afltak-ehf-lykur-endurbotum-a-varmarskola-i-mosfellsbae",
+  "title": "Afltak ehf. lýkur endurbótum á Varmárskóla í Mosfellsbæ",
+  "sum": "Afltak ehf. lýkur endurbótum á Varmárskóla í Mosfellsbæ Framkvæmdum við endurnýjun kjallara vesturálmu Varmárskóla í Mosfellsbæ er lokið og hefur endurnýjað kennsluhúsnæði verið tekið í notkun. Mosfellsbær og Afltak ehf. undirrituðu verksam",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-02T06:31:24.118680+00:00",
+  "id": 2
+ },
+ "74601739132c3674": {
+  "region": "Höfuðborgarsvæðið",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Reykjavíkurborg (verkkaupi)"
+  ],
+  "status": "Útboð",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-01",
+  "url": "https://byggingar.is/reykjavik-leitar-uppbyggingaradila-fyrir-sex-skolaverkefni/?utm_source=rss&utm_medium=rss&utm_campaign=reykjavik-leitar-uppbyggingaradila-fyrir-sex-skolaverkefni",
+  "title": "15.01.2026 Reykjavík leitar uppbyggingaraðila fyrir sex skólaverkefni",
+  "sum": "Reykjavík leitar uppbyggingaraðila fyrir sex skólaverkefni Reykjavíkurborg hefur auglýst markaðskönnun þar sem óskað er eftir samstarfi við uppbyggingaraðila um hönnun og byggingu leikskóla á fimm stöðum í borginni auk skólahúsnæðis fyrir u",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-02T06:31:24.118680+00:00",
+  "id": 6
+ },
+ "9a1fd076d411adb4": {
+  "region": "Höfuðborgarsvæðið",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "ÞG verk"
+  ],
+  "status": "Útboð",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-01",
+  "url": "https://byggingar.is/kaerunefnd-hafnar-krofu-thg-verktaka-um-stodvun-utbods/?utm_source=rss&utm_medium=rss&utm_campaign=kaerunefnd-hafnar-krofu-thg-verktaka-um-stodvun-utbods",
+  "title": "Kærunefnd hafnar kröfu ÞG verktaka um stöðvun útboðs",
+  "sum": "Kærunefnd hafnar kröfu ÞG verktaka um stöðvun útboðs vegna hjúkrunarheimilis í Vetrarmýri. Á fundi bæjarráðs Garðabæjar þann 1. desember 2026 var lögð fram ákvörðun kærunefndar útboðsmála í máli nr. 52/2026, ÞG verktakar ehf. gegn Garðabæ, ",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-02T06:31:24.118680+00:00",
+  "id": 7
+ },
+ "fd45349e32d1cff7": {
+  "region": "Suðurland",
+  "type": "Íbúðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-01",
+  "url": "https://byggingar.is/fjolbylishusid-vid-vigtartorg-a-ad-vera-tilbuid-naesta-sumar/?utm_source=rss&utm_medium=rss&utm_campaign=fjolbylishusid-vid-vigtartorg-a-ad-vera-tilbuid-naesta-sumar",
+  "title": "Fjölbýlishúsið við Vigtartorg á að vera tilbúið næsta sumar",
+  "sum": "Fjölbýlishúsið við Vigtartorg á að vera tilbúið næsta sumar Nýja fjölbýlishúsið við Tangagötu, sem Steini og Olli ehf. byggja við Vigtartorg í Vestmannaeyjum, á að vera tilbúið næsta sumar. Þetta kemur fram í viðtali Halldórs Halldórssonar ",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-02T06:31:24.118680+00:00",
+  "id": 8
+ },
+ "18b62fb15203f388": {
+  "region": "Suðurland",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "Dagskráin – Suðurland",
+  "date": "2026-12-01",
+  "url": "https://www.dfs.is/frettir/frett/oddfellowstukan-atli-styrkir-uppbyggingu-skynjunarherbergis-hja-viss/",
+  "title": "Oddfellowstúkan Atli styrkir uppbyggingu skynjunarherbergis hjá VISS",
+  "sum": "Þann 19. nóvember sl. fékk VISS vinnu- og hæfingarstöð á Selfossi styrk að upphæð 800.000 krónur frá Oddfellowstúku nr. 28 Atla. Styrkurinn verður nýttur til að efla skynjunarherbergi í húsnæði VISS. Skynjunarherbergi er sérútbúið rými sem ",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-02T06:31:24.118680+00:00",
+  "id": 9
  }
 }
