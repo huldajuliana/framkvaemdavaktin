@@ -33315,5 +33315,68 @@
   "tsort": "",
   "first_seen": "2026-12-03T10:58:02.813208+00:00",
   "id": 10
+ },
+ "54f090915466a515": {
+  "region": "Suðurland",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Útboð",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-03",
+  "url": "https://byggingar.is/landsvirkjun-bydur-ut-taeknibunad-fyrir-aflstod-hvammsvirkjunar/?utm_source=rss&utm_medium=rss&utm_campaign=landsvirkjun-bydur-ut-taeknibunad-fyrir-aflstod-hvammsvirkjunar",
+  "title": "08.04.2027 Landsvirkjun býður út tæknibúnað fyrir aflstöð Hvammsvirkjunar",
+  "sum": "Landsvirkjun býður út tæknibúnað fyrir aflstöð Hvammsvirkjunar Landsvirkjun hefur auglýst eftir tilboðum í hönnun, framleiðslu, afhendingu, uppsetningu og gangsetningu tæknibúnaðar fyrir aflstöð Hvammsvirkjunar í Þjórsá. Verkið er boðið út ",
+  "tender": "2027",
+  "start": "",
+  "end": "",
+  "tsort": "2027-01",
+  "first_seen": "2026-12-03T15:39:58.214909+00:00",
+  "id": 1
+ },
+ "44ff6cca7cb95fda": {
+  "region": "Vestfirðir",
+  "type": "Atvinna",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "Bæjarins besta – Vestfirðir",
+  "date": "2026-12-03",
+  "url": "https://bb.is/2026/12/isafjordur-staekkun-hotelsins-i-skodun/",
+  "title": "Ísafjörður: stækkun hótelsins í skoðun",
+  "sum": "Fram kemur í erindi Hótels Ísafjarðar til Ísafjarðarbæjar að nýlega hafi komið öflugir fjárfestar inn í rekstur Hótels Ísafjarðar og hefur ný stjórn til skoðunar að stækka hótelið. Þar sem Ísafjarðarbær vinnur nú að nýju miðbæjarskipulagi ó",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-03T15:39:58.214909+00:00",
+  "id": 2
+ },
+ "e4dfc2bf036d2476": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Verklok",
+  "src": "Bæjarins besta – Vestfirðir",
+  "date": "2026-12-03",
+  "url": "https://bb.is/2026/12/hvala-unnid-ad-umhverfismati-fyrir-haspennulinur/",
+  "title": "Hvalá: unnið að umhverfismati fyrir háspennulínur",
+  "sum": "Lokið er matsáætlun fyrir raflínur frá Hvalá að Miðdal og þaðan í Kollafjörð, Hvalárlína 1 og Miðdalslína 1. Næsta skref er að vinna umhverfismat fyrir þá valkosti sem valdir voru. Spennustig raflínunnar verður 132 kV. Landsnet er framkvæmd",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-03T15:39:58.214909+00:00",
+  "id": 3
  }
 }
