@@ -33651,5 +33651,26 @@
   "tsort": "",
   "first_seen": "2026-12-04T17:41:59.852831+00:00",
   "id": 11
+ },
+ "c66166e04ef9b1c0": {
+  "region": "Höfuðborgarsvæðið",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Útboð",
+  "src": "RÚV – fréttir",
+  "date": "2026-12-04",
+  "url": "https://www.ruv.is/frettir/innlent/2026-12-04-ekki-ljost-hvort-stadfestingu-ogildingar-lodauthlutunar-verdi-afryjad-495071/",
+  "title": "Ekki ljóst hvort staðfestingu ógildingar lóðaúthlutunar verði áfrýjað",
+  "sum": "Lögmaður Kópavogsbæjar segir ekki liggja fyrir hvort dómi þar sem ógilding innviðaráðuneytisins á úthlutun sex lóða við Roðahvarf var staðfest verði áfrýjað. Málið snúist um formsatriði við fjármögnun verktaka í aðdraganda útboðsins.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-04T21:23:38.427486+00:00",
+  "id": 1
  }
 }
