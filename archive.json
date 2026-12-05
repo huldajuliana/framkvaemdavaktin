@@ -33840,5 +33840,47 @@
   "tsort": "2026-12",
   "first_seen": "2026-12-05T17:44:01.924524+00:00",
   "id": 8
+ },
+ "1afb11ef96ab0cd2": {
+  "region": "Landið allt",
+  "type": "Íbúðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "mbl.is – innlent",
+  "date": "2026-12-05",
+  "url": "https://www.mbl.is/frettir/innlent/2026/12/05/sala_ibuda_hefst_a_vatnsendahaed/",
+  "title": "Sala íbúða hefst á Vatnsendahæð",
+  "sum": "Mikil uppbygging hefur átt sér stað í Vatnsendahvarfi á árinu og styttist í að fyrstu íbúðirnar komi í sölu.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-05T21:09:45.442270+00:00",
+  "id": 1
+ },
+ "2555918e308215c1": {
+  "region": "Landið allt",
+  "type": "Atvinna",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "RÚV – fréttir",
+  "date": "2026-12-05",
+  "url": "https://www.ruv.is/frettir/innlent/2026-12-05-hornfirdingar-kjosa-um-nyjan-midbae-og-mikil-uppbygging-gaeti-hafist-495179/",
+  "title": "Hornfirðingar kjósa um nýjan miðbæ og mikil uppbygging gæti hafist",
+  "sum": "Íbúar á Hornafirði kjósa um hvort halda skuli áfram með nýtt miðbæjarskipulag og verði tillagan samþykkt fer mikil uppbygging af stað. Áhyggjur eru af að ekki verði í boði að kaupa í nýju atvinnuhúsnæði heldur aðeins leigja.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-05T21:09:45.442270+00:00",
+  "id": 2
  }
 }
