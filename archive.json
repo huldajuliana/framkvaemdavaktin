@@ -33672,5 +33672,173 @@
   "tsort": "",
   "first_seen": "2026-12-04T21:23:38.427486+00:00",
   "id": 1
+ },
+ "2a889516e219a859": {
+  "region": "Höfuðborgarsvæðið",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Útboð",
+  "src": "mbl.is – innlent",
+  "date": "2026-12-05",
+  "url": "https://www.mbl.is/frettir/innlent/2026/12/05/efast_um_ad_oxar_hafi_sjalft_uppfyllt_krofurnar/",
+  "title": "Efast um að Öxar hafi sjálft uppfyllt kröfurnar",
+  "sum": "Bæjarstjóri Kópavogs segir það félagsins að sýna fram á tjón og lögmaður bæjarins dregur í efa að umsókn þess hafi uppfyllt útboðskröfur.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-05T17:44:01.924524+00:00",
+  "id": 1
+ },
+ "021aa60eed2f2642": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "mbl.is – innlent",
+  "date": "2026-12-05",
+  "url": "https://www.mbl.is/frettir/innlent/2026/12/05/ahold_um_fundi_og_fundargerdir/",
+  "title": "Áhöld um fundi og fundargerðir",
+  "sum": "Tölvupóstsamskipti í gögnum, sem Landsvirkjun afhenti stjórnskipunar- og eftirlitsnefnd Alþingis, styðja ekki þá frásögn Daða Más Kristóferssonar fjármálaráðherra að um tvo aðskilda fundi hafi verið að ræða þegar hann fundaði með stjórn Lan",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-05T17:44:01.924524+00:00",
+  "id": 2
+ },
+ "f439cb10f9922e5c": {
+  "region": "Norðurland eystra",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "mbl.is – innlent",
+  "date": "2026-12-05",
+  "url": "https://www.mbl.is/frettir/innlent/2026/12/05/rafmagnsleysi_vid_dettifoss/",
+  "title": "Rafmagnsleysi við Dettifoss",
+  "sum": "„Þetta er gríðarlega mikilvæg framkvæmd á vaxandi svæði sem tekur á móti 300 þúsund ferðamönnum á ári og litlir innviðir eru fyrir hendi,“ segir Bergþór Bjarnason sveitarstjóri Norðurþings um raforkutengingu við Dettifoss, en samningur um t",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-05T17:44:01.924524+00:00",
+  "id": 3
+ },
+ "1528d03c4df365bf": {
+  "region": "Höfuðborgarsvæðið",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "Vísir – allt",
+  "date": "2026-12-05",
+  "url": "https://www.visir.is/g/20262973136d/menningarmidstodin-i-smaralind-heitir-hulduheimar",
+  "title": "Menningar­mið­stöðin í Smára­lind heitir Hulduheimar",
+  "sum": "Menningarmiðstöð Kópavogs sem opnar í Smáralind á næsta ári hefur fengið heitið Hulduheimar. Efnt var til nafnasamkeppni um heitið síðastliðið vor og var það Jakob Viðar Guðmundsson íbúi í Kópavogi sem átti sigurtillöguna.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-05T17:44:01.924524+00:00",
+  "id": 4
+ },
+ "5ee569e98ade3009": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "Vísir – allt",
+  "date": "2026-12-05",
+  "url": "https://www.visir.is/g/20262973071d/greinendur-telja-visbendingar-um-mikla-verdlaekkun-byggingarrettar",
+  "title": "Grein­endur telja vís­bendingar um mikla verð­lækkun byggingarréttar",
+  "sum": "Söluverð Blikastaðalands er um þriðjungi lægra en greinendur IFS höfðu reiknað með og segja áhugavert að stjórn Arion banka ákveði að selja landið þegar flest bendir til mikilla erfiðleika á bygginga- og fasteignamarkaði. Þeir telja vísbend",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-05T17:44:01.924524+00:00",
+  "id": 5
+ },
+ "7f31ce51e1a79833": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "Vísir – allt",
+  "date": "2026-12-05",
+  "url": "https://www.visir.is/g/20262973017d/erfid-akstursskilyrdi-yfir-holtavorduheidi-og-brottubrekku",
+  "title": "Erfið aksturs­skil­yrði yfir Holta­vörðu­heiði og Bröttu­brekku",
+  "sum": "Varað er við erfiðum akstursskilyrðum yfir Holtavörðuheiði og Bröttubrekku í dag. Þetta á ekki síst við í dag á milli klukkan 15:00 og 18:00 að því er fram kemur á vef Vegagerðarinnar.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-05T17:44:01.924524+00:00",
+  "id": 6
+ },
+ "66c06bacae14ca2d": {
+  "region": "Suðurland",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "RÚV – fréttir",
+  "date": "2026-12-05",
+  "url": "https://www.ruv.is/frettir/innlent/2026-12-05-nytt-skataheimili-byggt-a-selfossi-495114/",
+  "title": "Nýtt skátaheimili byggt á Selfossi",
+  "sum": "Framkvæmdir eru nú hafnar við byggingu á nýju skátaheimili á Selfossi en fyrstu skóflustungurnar að heimilinu voru teknar í gær.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-05T17:44:01.924524+00:00",
+  "id": 7
+ },
+ "19c7cdc466608511": {
+  "region": "Höfuðborgarsvæðið",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Útboð",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-05",
+  "url": "https://byggingar.is/drattarbilar-velaleiga-laegstbjodandi-i-gatnagerd-og-lagnir-i-hnodraholti/?utm_source=rss&utm_medium=rss&utm_campaign=drattarbilar-velaleiga-laegstbjodandi-i-gatnagerd-og-lagnir-i-hnodraholti",
+  "title": "Dráttarbílar Vélaleiga lægstbjóðandi í gatnagerð og lagnir í Hnoðraholti",
+  "sum": "Dráttarbílar Vélaleiga lægstbjóðandi í gatnagerð og lagnir í Hnoðraholti Tilboð voru opnuð föstudaginn 4. desember 2026 í útboð Garðabæjar vegna gatnagerðar og lagna í Hnoðraholti suður – Háholti. Alls bárust ellefu tilboð í verkið og voru ",
+  "tender": "4. desember 2026",
+  "start": "",
+  "end": "",
+  "tsort": "2026-12",
+  "first_seen": "2026-12-05T17:44:01.924524+00:00",
+  "id": 8
  }
 }
