@@ -33882,5 +33882,26 @@
   "tsort": "",
   "first_seen": "2026-12-05T21:09:45.442270+00:00",
   "id": 2
+ },
+ "c6f2c63d02c75937": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "mbl.is – innlent",
+  "date": "2026-12-06",
+  "url": "https://www.mbl.is/frettir/innlent/2026/12/06/byggt_verdur_a_lod_vid_laugaveg/",
+  "title": "Byggt verður á lóð við Laugaveg",
+  "sum": "Nú stendur fyrir dyrum uppbygging á lóðinni nr. 73 við Laugaveg. Áður fyrr stóð á lóðinni veitingahús (Gamla vínhúsið o.fl.) sem var flutt á lóðina Hverfisgötu 86a árið 2018.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-06T17:38:35.592790+00:00",
+  "id": 1
  }
 }
