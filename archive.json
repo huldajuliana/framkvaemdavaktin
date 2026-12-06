@@ -33903,5 +33903,26 @@
   "tsort": "",
   "first_seen": "2026-12-06T17:38:35.592790+00:00",
   "id": 1
+ },
+ "124860ccfc9ef78e": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Vegagerðin (verkkaupi)"
+  ],
+  "status": "Skipulag",
+  "src": "mbl.is – innlent",
+  "date": "2026-12-06",
+  "url": "https://www.mbl.is/frettir/innlent/2026/12/06/vegagerdin_varar_vid_holum_vida/",
+  "title": "Vegagerðin varar við holum víða",
+  "sum": "Hitabreytingar valda skemmdum á vegaklæðningum.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-06T21:06:45.183278+00:00",
+  "id": 1
  }
 }
