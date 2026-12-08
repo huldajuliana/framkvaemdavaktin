@@ -34491,5 +34491,47 @@
   "tsort": "",
   "first_seen": "2026-12-08T21:07:36.575482+00:00",
   "id": 13
+ },
+ "4873c7259e781230": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "RÚV – fréttir",
+  "date": "2026-12-08",
+  "url": "https://www.ruv.is/frettir/innlent/2026-12-08-stefna-ad-opnun-fljotaganga-haustid-2030-495466/",
+  "title": "Stefna að opnun Fljótaganga haustið 2030",
+  "sum": "Framkvæmdir við Fljótagöng eiga að hefjast síðsumars á næsta ári og stefnt er að því að hægt verði að keyra í gegnum þau haustið 2030, segir svæðisstjóri Norðursvæðis Vegagerðarinnar.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-08T23:55:57.472457+00:00",
+  "id": 1
+ },
+ "1ee0b9bb114a0cb9": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "RÚV – fréttir",
+  "date": "2026-12-08",
+  "url": "https://www.ruv.is/frettir/innlent/2026-12-08-omissandi-innvidir-byggdir-upp-sem-eyland-495461/",
+  "title": "Ómissandi innviðir byggðir upp sem eyland",
+  "sum": "Framkvæmdastjóri almannavarnarnefndar segir að bæta þurfi varatengingar milli mikilvægra innviða á höfuðborgarsvæðinu, svo sem vatnsveitna, vegna sprunguvár.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-08T23:55:57.472457+00:00",
+  "id": 2
  }
 }
