@@ -34533,5 +34533,237 @@
   "tsort": "",
   "first_seen": "2026-12-08T23:55:57.472457+00:00",
   "id": 2
+ },
+ "b440dca236e2aa2f": {
+  "region": "Höfuðborgarsvæðið",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "2,8 ma.kr.",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "mbl.is – innlent",
+  "date": "2026-12-09",
+  "url": "https://www.mbl.is/frettir/innlent/2026/12/09/aaetla_2_8_milljarda_kostnad_vid_nytt_hafnarhus/",
+  "title": "Áætla 2,8 milljarða kostnað við nýtt Hafnarhús",
+  "sum": "Skipulagsfulltrúi Reykjavíkur vísaði í gær tillögu að breytingu á deiliskipulagi vegna nýs Hafnarhúss við Skarfabakka til afgreiðslu umhverfis- og skipulagsráðs.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-09T23:52:58.141656+00:00",
+  "id": 1
+ },
+ "76482cfadc777c20": {
+  "region": "Vestfirðir",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Útboð",
+  "src": "mbl.is – innlent",
+  "date": "2026-12-09",
+  "url": "https://www.mbl.is/frettir/innlent/2026/12/09/logreglustodin_loksins_tekin_i_gegn/",
+  "title": "Lögreglustöðin loksins tekin í gegn",
+  "sum": "Útboð vegna lagfæringa á lögreglustöðinni við Hafnarstræti á Ísafirði fer fram á næstu vikum.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-09T23:52:58.141656+00:00",
+  "id": 2
+ },
+ "82f834c7abfa5a90": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "mbl.is – innlent",
+  "date": "2026-12-09",
+  "url": "https://www.mbl.is/frettir/innlent/2026/12/09/breytingarnar_kynntar_i_algjoru_framhjahlaupi/",
+  "title": "Breytingarnar kynntar „í algjöru framhjáhlaupi“",
+  "sum": "Bergþór Ólason, þingmaður Miðflokksins, vill að breytingar á gjaldtökuheimildum Ganga og brúar ohf. verði lagðar fram sem sérstakt þingmál.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-09T23:52:58.141656+00:00",
+  "id": 3
+ },
+ "f22735a2dbd349be": {
+  "region": "Höfuðborgarsvæðið",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "mbl.is – viðskipti",
+  "date": "2026-12-09",
+  "url": "https://www.mbl.is/frettir/innlent/2026/12/09/borgin_tilbuin_i_vidraedur_vid_eik/",
+  "title": "Borgin tilbúin í viðræður við Eik",
+  "sum": "Fasteignafélagið Eik hefur lagt fram fyrirspurn til skipulagsfulltrúa Reykjavíkur um að endurskoða takmarkanir aðalskipulags varðandi matvöruverslun á lóð Húsasmiðjunnar og Blómavals við Skútuvog 14-16, en skipulagið gerir ekki ráð fyrir ma",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-09T23:52:58.141656+00:00",
+  "id": 4
+ },
+ "e252228d5f7a3a8d": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "Vísir – allt",
+  "date": "2026-12-09",
+  "url": "https://www.visir.is/g/20262975132d/vanskil-fyrirtaekja-faerast-i-voxt",
+  "title": "Van­skil fyrir­tækja færast í vöxt",
+  "sum": "Á síðustu tólf mánuðum fóru 6,7 prósent fyrirtækja í byggingariðnaði og mannvirkjagerð á vanskilaskrá Creditinfo og var hlutfallið hvergi hærra.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-09T23:52:58.141656+00:00",
+  "id": 5
+ },
+ "eb14993abbe10e05": {
+  "region": "Suðurland",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Útboð",
+  "src": "Vísir – allt",
+  "date": "2026-12-09",
+  "url": "https://www.visir.is/g/20262974903d/kaeru-vegna-likamsraektarstodvar-i-eyjum-hafnad",
+  "title": "Kæru vegna líkams­ræktar­stöðvar í Eyjum hafnað",
+  "sum": "Úrskurðarnefnd hefur hafnað kæru vegna skilmála útboðs á rekstri líkamsræktarstöðvar í Vestmannaeyjum á þeim forsendum að bærinn hafi þegar gert bindandi samning um stöðina. Kærendur töldu skilmálana sérsniðna að World Class.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-09T23:52:58.141656+00:00",
+  "id": 6
+ },
+ "a0bcefec1503d385": {
+  "region": "Landið allt",
+  "type": "Íbúðir",
+  "scale": "Miðlungs",
+  "scaleFig": "110 m²",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "Vísir – allt",
+  "date": "2026-12-09",
+  "url": "https://www.visir.is/g/20262974935d/verdmunurinn-dregist-saman-um-helming",
+  "title": "Verð­munurinn dregist saman um helming",
+  "sum": "Fermetraverð nýrra fjölbýlishúsa var á bilinu tíu til ellefu prósent hærra en eldri íbúða í sama stærðarflokki síðustu tólf mánuði. Hlutfallið fyrir níutíu til 110 fermetra íbúðir hefur lækkað um rúman helming síðustu sjö ár og var 24,1 pró",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-09T23:52:58.141656+00:00",
+  "id": 7
+ },
+ "3b7e0c6112612d73": {
+  "region": "Suðurland",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Útboð",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-09",
+  "url": "https://byggingar.is/gelp-diving-ehf-laegstbjodandi-i-hafnarframkvaemdir-vid-gjabakka-i-vestmannaeyjum/?utm_source=rss&utm_medium=rss&utm_campaign=gelp-diving-ehf-laegstbjodandi-i-hafnarframkvaemdir-vid-gjabakka-i-vestmannaeyjum",
+  "title": "Gelp Diving ehf. lægstbjóðandi í hafnarframkvæmdir við Gjábakka í Vestmannaeyjum",
+  "sum": "Gelp Diving ehf. lægstbjóðandi í hafnarframkvæmdir við Gjábakka í Vestmannaeyjum Tilboð voru opnuð þriðjudaginn 8. desember 2026 í útboð vegna uppsetningar fendera við Gjábakka í Vestmannaeyjahöfn. Alls bárust fimm tilboð í verkið og voru þ",
+  "tender": "8. desember 2026",
+  "start": "",
+  "end": "",
+  "tsort": "2026-12",
+  "first_seen": "2026-12-09T23:52:58.141656+00:00",
+  "id": 8
+ },
+ "a925964631b375ec": {
+  "region": "Austurland",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Útboð",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-09",
+  "url": "https://byggingar.is/bjoda-ut-framkvaemdir-eystra/?utm_source=rss&utm_medium=rss&utm_campaign=bjoda-ut-framkvaemdir-eystra",
+  "title": "Bjóða út framkvæmdir eystra",
+  "sum": "Bjóða út framkvæmdir eystra Skriður er að komast á uppbyggingu á Egilsstaðaflugvelli. Isavia hefur auglýst útboð á jarðvinnu og undirbúningsframkvæmdum vegna fyrirhugaðrar akbrautar á flugvellinum sem lengi hefur verið beðið eftir. Verkið e",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-09T23:52:58.141656+00:00",
+  "id": 9
+ },
+ "f68f1c88e1ff53e0": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Útboð",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-09",
+  "url": "https://byggingar.is/verkefnastjori-oskast-til-landris-byggingar-ehf/?utm_source=rss&utm_medium=rss&utm_campaign=verkefnastjori-oskast-til-landris-byggingar-ehf",
+  "title": "Verkefnastjóri óskast til Landris Byggingar ehf.",
+  "sum": "Verkefnastjóri óskast til Landris Byggingar ehf. Landris Byggingar ehf. hefur auglýst laust starf reynslumikils verkstjóra eða verkefnastjóra til að annast daglega stjórnun byggingarframkvæmda. Fyrirtækið vinnur að fjölbreyttum byggingarver",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-09T23:52:58.141656+00:00",
+  "id": 10
+ },
+ "6a4523a3a341757b": {
+  "region": "Vestfirðir",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "2,4 ma.kr.",
+  "verk": [
+   "Ístak",
+   "ÞG verk"
+  ],
+  "status": "Útboð",
+  "src": "Bæjarins besta – Vestfirðir",
+  "date": "2026-12-09",
+  "url": "https://bb.is/2026/12/djupifjordur-opnun-tilboda-frestad-til-fostudags/",
+  "title": "Djúpifjörður: opnun tilboða frestað til föstudags",
+  "sum": "Opnun tilboða í smíði brúar yfir Djúpafjörð var frestað í gær og verða þau opnuð á föstudaginn. Að sögn Vegagerðarinnar var það vegna óska frá bjóðendunum tveimur. Tilboð voru opnuð í september sl. og bárust tvö tilboð, frá ÞG verktökum og ",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-09T23:52:58.141656+00:00",
+  "id": 11
  }
 }
