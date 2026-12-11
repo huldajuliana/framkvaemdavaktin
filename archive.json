@@ -34996,5 +34996,47 @@
   "tsort": "",
   "first_seen": "2026-12-11T02:18:16.786437+00:00",
   "id": 11
+ },
+ "d92104417fe46fce": {
+  "region": "Landið allt",
+  "type": "Íbúðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "mbl.is – innlent",
+  "date": "2026-12-11",
+  "url": "https://www.mbl.is/frettir/innlent/2026/12/11/oseldum_ibudum_fjolgadi_um_45_prosent/",
+  "title": "Óseldum íbúðum fjölgaði um 45%",
+  "sum": "Óseldar íbúðir á Suðurnesjum voru um 45% fleiri í byrjun mánaðarins en þær voru í desember í fyrra.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-11T06:25:28.217934+00:00",
+  "id": 1
+ },
+ "cca2f968cda6d0ac": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "mbl.is – innlent",
+  "date": "2026-12-11",
+  "url": "https://www.mbl.is/frettir/innlent/2026/12/11/stefna_a_ad_tifalda_fjolda_gistiryma/",
+  "title": "Stefna á að tífalda fjölda gistirýma",
+  "sum": "Samkvæmt tillögu að nýju deiliskipulagi er gert ráð fyrir gistihúsi ásamt móttöku og matsal í núverandi húsi en við það verður byggð ný gistiálma.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-11T06:25:28.217934+00:00",
+  "id": 2
  }
 }
