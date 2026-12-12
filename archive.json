@@ -35038,5 +35038,152 @@
   "tsort": "",
   "first_seen": "2026-12-11T06:25:28.217934+00:00",
   "id": 2
+ },
+ "960983bcdd0ddb08": {
+  "region": "Höfuðborgarsvæðið",
+  "type": "Íbúðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "Vísir – allt",
+  "date": "2026-12-11",
+  "url": "https://www.visir.is/g/20262976186d/gongubru-beinir-haum-formum-inn-i-ibudahverfi",
+  "title": "Göngu­brú beinir háum förmum inn í íbúða­hverfi",
+  "sum": "Bílstjórar Eimskipa þurfa að aka með háa farma um íbúðahverfi í Reykjavík nánast á hverjum degi vegna hæðartakmarkana við göngubrúna yfir Sæbraut en félagið nefnir Skeiðarvog sem eina af þeim götum sem bílstjórarnir fara.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-12T02:07:53.616463+00:00",
+  "id": 1
+ },
+ "3a8da5bfc02c5215": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "Vísir – allt",
+  "date": "2026-12-11",
+  "url": "https://www.visir.is/g/20262975934d/hallalaus-fjarlog-a-medan-innvidirnir-brenna",
+  "title": "Halla­laus fjár­lög á meðan inn­viðirnir brenna",
+  "sum": "Það er full ástæða til að lýsa verulegum áhyggjum af rekstri og rekstrarhorfum Heilbrigðisstofnunar Vesturlands (HVE).",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-12T02:07:53.616463+00:00",
+  "id": 2
+ },
+ "1a91bed77943f7cb": {
+  "region": "Höfuðborgarsvæðið",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "RÚV – fréttir",
+  "date": "2026-12-11",
+  "url": "https://www.ruv.is/frettir/erlent/2026-12-11-tuttugu-drepnir-i-aras-a-straetisvagn-495716/",
+  "title": "Tuttugu drepnir í árás á strætisvagn",
+  "sum": "Þrír háttsettir innan Úkraínuhers voru drepnir í miðborg Kyiv í morgun og minnst 25 í tveimur árásum á borgina Zaporizhzia í dag. Strætisvagn á leið yfir fjölfarna brú var sprengdur.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-12T02:07:53.616463+00:00",
+  "id": 3
+ },
+ "226849eb816e64e8": {
+  "region": "Austurland",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Hafnar",
+  "src": "RÚV – fréttir",
+  "date": "2026-12-11",
+  "url": "https://www.ruv.is/frettir/innlent/2026-12-11-egilsstadaflugvollur-verdur-uppfaerdur-med-nyrri-akstursbraut-495684/",
+  "title": "Egilsstaðaflugvöllur verður uppfærður með nýrri akstursbraut",
+  "sum": "Isavia ætlar að hefja gerð akstursbrautar meðfram Egilsstaðaflugvelli eftir áramót. Framkvæmdir taka tvö og hálft ár og jarðvinna í fyrsta áfanga hefur verið boðin út.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-12T02:07:53.616463+00:00",
+  "id": 4
+ },
+ "c1718af62288a4f7": {
+  "region": "Landið allt",
+  "type": "Íbúðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Hafnar",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-11",
+  "url": "https://byggingar.is/fyrsta-skoflustungan-tekin-ad-nyju-ibudahverfi-a-holmavik/?utm_source=rss&utm_medium=rss&utm_campaign=fyrsta-skoflustungan-tekin-ad-nyju-ibudahverfi-a-holmavik",
+  "title": "Fyrsta skóflustungan tekin að nýju íbúðahverfi á Hólmavík",
+  "sum": "Fyrsta skóflustungan tekin að nýju íbúðahverfi á Hólmavík Framkvæmdir eru hafnar við nýtt íbúðahverfi í Brandskjólum á Hólmavík. Dagrún Fanný Liljarsdóttir, sveitarstjóri Strandabyggðar, tók fyrstu skóflustunguna fimmtudaginn 10. desember 2",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-12T02:07:53.616463+00:00",
+  "id": 5
+ },
+ "54426f2476688730": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Útboð",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-11",
+  "url": "https://byggingar.is/21-01-2027-hrunamannahreppur-bydur-ut-366-kilometra-vatnslogn/?utm_source=rss&utm_medium=rss&utm_campaign=21-01-2027-hrunamannahreppur-bydur-ut-366-kilometra-vatnslogn",
+  "title": "21.01.2027 Hrunamannahreppur býður út 36,6 kílómetra vatnslögn",
+  "sum": "Hrunamannahreppur býður út 36,6 kílómetra vatnslögn Hrunamannahreppur hefur auglýst eftir tilboðum í umfangsmiklar jarðvinnu- og lagn framkvæmdir vegna nýrrar kaldavatnsveitu frá Blákvísl á Hrunamannaafrétti að Flúðum. Um er að ræða lagning",
+  "tender": "",
+  "start": "2027",
+  "end": "2028",
+  "tsort": "2027-01",
+  "first_seen": "2026-12-12T02:07:53.616463+00:00",
+  "id": 6
+ },
+ "d565b057039701f2": {
+  "region": "Vestfirðir",
+  "type": "Íbúðir",
+  "scale": "Lítil",
+  "scaleFig": "8 íbúðir",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "Bæjarins besta – Vestfirðir",
+  "date": "2026-12-11",
+  "url": "https://bb.is/2026/12/iskalk-byggja-8-ibudir-i-sudavik/",
+  "title": "Ískalk : byggja 8 íbúðir í Súðavík",
+  "sum": "Íslenska kalkþörungafélagið ehf hefur samið við Vestfirskir-Tangi ehf. um byggingu 8 íbúða við Grundarstræti í Súðavík (ofan við hreppsskrifstofuna). Að sögn Halldórs Halldórssonar, framkvæmdastjóra Ískalks er byrjað að grafa fyrir undirstö",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-12T02:07:53.616463+00:00",
+  "id": 7
  }
 }
