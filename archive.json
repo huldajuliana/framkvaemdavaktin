@@ -35185,5 +35185,47 @@
   "tsort": "",
   "first_seen": "2026-12-12T02:07:53.616463+00:00",
   "id": 7
+ },
+ "c3985b8761fd7bb6": {
+  "region": "Vestfirðir",
+  "type": "Íbúðir",
+  "scale": "Miðlungs",
+  "scaleFig": "500 m²",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Í byggingu",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-12",
+  "url": "https://byggingar.is/kalkthorungafelagid-semur-vid-vestfirska-tanga-um-byggingu-atta-ibuda/?utm_source=rss&utm_medium=rss&utm_campaign=kalkthorungafelagid-semur-vid-vestfirska-tanga-um-byggingu-atta-ibuda",
+  "title": "Kalkþörungafélagið semur við Vestfirska-Tanga um byggingu átta íbúða",
+  "sum": "Kalkþörungafélagið semur við Vestfirska-Tanga um byggingu átta íbúða Íslenska kalkþörungafélagið hefur undirritað verksamning við Vestfirska-Tanga um byggingu átta íbúða í Súðavík samhliða umfangsmikilli uppbyggingu nýrrar kalkþörungaverksm",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-13T00:51:34.874792+00:00",
+  "id": 1
+ },
+ "ce10d6f81d6035a1": {
+  "region": "Landið allt",
+  "type": "Íbúðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Hafnar",
+  "src": "Bæjarins besta – Vestfirðir",
+  "date": "2026-12-12",
+  "url": "https://bb.is/2026/12/strandabyggd-fyrsta-skoflustunga-ad-nyju-ibudahverfi/",
+  "title": "Strandabyggð: fyrsta skóflustunga að nýju íbúðahverfi",
+  "sum": "Á fimmtudaginn hófust framkvæmdir á Hólmavík við nýtt íbúðahverfi í Brandskjólum, sem er skammt frá íþróttahúsinu og Félagsheimilinu. Dagrún Fanný Liljarsdóttir, sveitarstjóri sagði í samtali við Bæjarins besta að þetta hafi svo sannarlega ",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-13T00:51:34.874792+00:00",
+  "id": 2
  }
 }
