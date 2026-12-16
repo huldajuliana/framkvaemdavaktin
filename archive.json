@@ -36088,5 +36088,215 @@
   "tsort": "",
   "first_seen": "2026-12-15T10:35:59.133714+00:00",
   "id": 8
+ },
+ "d04f3a6af4a40fbe": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "mbl.is – innlent",
+  "date": "2026-12-15",
+  "url": "https://www.mbl.is/frettir/innlent/2026/12/15/meirihluti_ibua_samthykkir_aform_um_nyjan_midbae_a_/",
+  "title": "Meirihluti íbúa samþykkir áform um nýjan miðbæ á Höfn",
+  "sum": "Rúm 60% þeirra sem tóku þátt í ráðgefandi íbúakosningu í Sveitarfélaginu Hornafirði samþykktu fyrirhugaðan samning sveitarfélagsins við fasteignaþróunarfélagið Landsbyggð um uppbyggingu nýs miðbæjar á Höfn.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-16T04:05:42.366457+00:00",
+  "id": 1
+ },
+ "f44f0522b593fcb4": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "Vísir – allt",
+  "date": "2026-12-15",
+  "url": "https://www.visir.is/g/20262977899d/rumlega-30-vildu-forstjorastolinn-en-asta-var-radin",
+  "title": "Rúm­lega 30 vildu for­stjórastólinn en Ásta var ráðin",
+  "sum": "Alls sóttu 32 um starf forstjóra Landsvirkjunar og var Ásta Sigríður Fjeldsted, nýráðinn forstjóri fyrirtækisins, ekki meðal þeirra heldur var haft samband við hana um starfið. Brynja Baldursdóttir stjórnarformaður Landsvirkjunar segir í sv",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-16T04:05:42.366457+00:00",
+  "id": 2
+ },
+ "7790561adcf4bf51": {
+  "region": "Vestfirðir",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Vegagerðin (verkkaupi)"
+  ],
+  "status": "Útboð",
+  "src": "Vísir – allt",
+  "date": "2026-12-15",
+  "url": "https://www.visir.is/g/20262977737d/skyringarvidraedur-um-gufudalssveit",
+  "title": "Skýringarviðræður um Gufu­dals­sveit",
+  "sum": "Vegagerðinni bárust tvö tilboð í aukaútboði vegna lokaáfanga Vestfjarðavegar um Gufudalssveit en þeim var skilað inn síðastliðinn föstudag. Fjárhæðir tilboða verða ekki gefnar upp að sinni en Vegagerðin segir að núna séu hafnar skýringarvið",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-16T04:05:42.366457+00:00",
+  "id": 3
+ },
+ "ca0abed1a7826177": {
+  "region": "Landið allt",
+  "type": "Atvinna",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "Vísir – allt",
+  "date": "2026-12-15",
+  "url": "https://www.visir.is/g/20262977749d/tnt-skortur-vaentanlegur-i-evropu",
+  "title": "TNT-skortur væntan­legur í Evrópu",
+  "sum": "Sprengingin í Prva Iskra-verksmiðjunni í Serbíu gæti haft töluverð áhrif á hergagnaframleiðslu í Evrópu og annars staðar í heiminum. Hún var önnur einungis tveggja verksmiðja í heimsálfunni sem framleiddu TNT sem er mikið notað við framleið",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-16T04:05:42.366457+00:00",
+  "id": 4
+ },
+ "42955f6652f3e765": {
+  "region": "Landið allt",
+  "type": "Íbúðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "Vísir – allt",
+  "date": "2026-12-15",
+  "url": "https://www.visir.is/g/20262977717d/skammir-fyrir-ad-segja-fokkt-i-pontu",
+  "title": "Skammir fyrir að segja „fökkt“ í pontu",
+  "sum": "Forseti Alþingis gerði alvarlega athugasemd við orðaval þingmanns Samfylkingar sem sagði að láglaunafólk sem vilji komast inn á húsnæðismarkaðinn sé „fökkt“. Þingmaðurinn telur áform um uppbyggingu hagkvæmra leiguíbúða mögulega breyta því.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-16T04:05:42.366457+00:00",
+  "id": 5
+ },
+ "dcbac6be9668be00": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "RÚV – fréttir",
+  "date": "2026-12-15",
+  "url": "https://www.ruv.is/frettir/innlent/2026-12-15-ottast-ad-adgerdir-veki-falskar-vonir-496093/",
+  "title": "Óttast að aðgerðir veki falskar vonir",
+  "sum": "Formaður Byggiðnar segir aðgerðir stjórnvalda á húsaleigumarkaði ekki duga til að verja störf á byggingarmarkaði og vekja falskar vonir. Fyrirtæki séu þegar byrjuð að segja upp starfsfólki.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-16T04:05:42.366457+00:00",
+  "id": 6
+ },
+ "eb05819d8aa54b57": {
+  "region": "Landið allt",
+  "type": "Íbúðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "RÚV – fréttir",
+  "date": "2026-12-15",
+  "url": "https://www.ruv.is/frettir/innlent/2026-12-15-langir-bidlistar-eftir-odyru-leiguhusnaedi-496025/",
+  "title": "Langir biðlistar eftir ódýru leiguhúsnæði",
+  "sum": "Byggja þarf mörg þúsund íbúðir á næstu árum til að mæta vaxandi eftirspurn eftir ódýru leiguhúsnæði. Þetta segir sviðsstjóri hjá Alþýðusambandi Íslands sem fagnar ákvörðun ríkisstjórnarinnar um að hraða uppbyggingu á leigumarkaði.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-16T04:05:42.366457+00:00",
+  "id": 7
+ },
+ "444b2aae7395b0ab": {
+  "region": "Höfuðborgarsvæðið",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Útboð",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-15",
+  "url": "https://byggingar.is/gardabaer-semur-vid-drattarbila-velaleigu-530-milljona-verk-i-hnodraholti-sudur-haholti/?utm_source=rss&utm_medium=rss&utm_campaign=gardabaer-semur-vid-drattarbila-velaleigu-530-milljona-verk-i-hnodraholti-sudur-haholti",
+  "title": "Garðabær semur við Dráttarbíla Vélaleigu 530 milljóna verk í Hnoðraholti suður – Háholti",
+  "sum": "Garðabær semur við Dráttarbíla Vélaleigu 530 milljóna verk í Hnoðraholti suður – Háholti Bæjarráð Garðabæjar samþykkti á fundi sínum þann 15. desember 2026 að taka tilboði Dráttarbíla Vélaleigu ehf. í gatnagerð og lagnir í Hnoðraholti suður",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-16T04:05:42.366457+00:00",
+  "id": 8
+ },
+ "d4adc07fd5e8bc05": {
+  "region": "Suðurland",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Vegagerðin (verkkaupi)"
+  ],
+  "status": "Útboð",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-15",
+  "url": "https://byggingar.is/vegagerdin-bydur-ut-endurgerd-200-metra-sjovarnar-i-herdisarvik/?utm_source=rss&utm_medium=rss&utm_campaign=vegagerdin-bydur-ut-endurgerd-200-metra-sjovarnar-i-herdisarvik",
+  "title": "05.01.2027 Vegagerðin býður út endurgerð 200 metra sjóvarnar í Herdísarvík",
+  "sum": "Vegagerðin býður út endurgerð 200 metra sjóvarnar í Herdísarvík Vegagerðin hefur auglýst eftir tilboðum í endurgerð sjóvarnar við Herdísarvík í Sveitarfélaginu Ölfusi. Um er að ræða endurgerð um 200 metra langrar sjóvarnar þar sem áætlað er",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-16T04:05:42.366457+00:00",
+  "id": 9
+ },
+ "bb29fd6cae8519b4": {
+  "region": "Suðurland",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Í byggingu",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-15",
+  "url": "https://byggingar.is/bruarturninn-ris-vid-olfusa/?utm_source=rss&utm_medium=rss&utm_campaign=bruarturninn-ris-vid-olfusa",
+  "title": "Brúart­urninn rís við Ölfusá",
+  "sum": "Brúart­urninn rís við Ölfusá Uppsetning brúarturns nýrrar Ölfusárbrúar í Efri-Laugardælaeyju er hafin og eru neðstu einingar turnsins þegar komnar á sinn stað. Fullbyggður verður turninn 60 metra hár og munu 40 kaplar, sem bera uppi brúna, ",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-16T04:05:42.366457+00:00",
+  "id": 10
  }
 }
