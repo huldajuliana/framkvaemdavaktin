@@ -36509,5 +36509,47 @@
   "tsort": "",
   "first_seen": "2026-12-16T19:16:11.044462+00:00",
   "id": 8
+ },
+ "6310bc330b4b9f3a": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "3 ma.kr.",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "mbl.is – innlent",
+  "date": "2026-12-16",
+  "url": "https://www.mbl.is/frettir/innlent/2026/12/16/gaeti_kostad_landsvirkjun_3_milljarda/",
+  "title": "Gæti kostað Landsvirkjun 3 milljarða",
+  "sum": "Kostnaður orkufyrirtækja landsins mun aukast um nokkra milljarða miðað við breytinguna.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-16T21:33:04.934196+00:00",
+  "id": 1
+ },
+ "4e46c593b9c83ba1": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Útboð",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-16",
+  "url": "https://byggingar.is/husheild-hyrna-oskar-eftir-smidum-vegna-godrar-verkefnastodu/?utm_source=rss&utm_medium=rss&utm_campaign=husheild-hyrna-oskar-eftir-smidum-vegna-godrar-verkefnastodu",
+  "title": "15.01.2027 Húsheild Hyrna óskar eftir smiðum vegna góðrar verkefnastöðu",
+  "sum": "Húsheild Hyrna óskar eftir smiðum vegna góðrar verkefnastöðu Byggingarverktakinn Húsheild Hyrna hefur auglýst eftir reynslumiklum húsasmiðum til starfa vegna góðrar verkefnastöðu fyrirtækisins. Fram undan eru fjölbreytt verkefni á sviði nýb",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-16T21:33:04.934196+00:00",
+  "id": 2
  }
 }
