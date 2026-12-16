@@ -36340,5 +36340,174 @@
   "tsort": "",
   "first_seen": "2026-12-16T06:21:48.997562+00:00",
   "id": 2
+ },
+ "aebcd23d33875fac": {
+  "region": "Landið allt",
+  "type": "Íbúðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "mbl.is – viðskipti",
+  "date": "2026-12-16",
+  "url": "https://www.mbl.is/vidskipti/frettir/2026/12/16/mesta_laekkun_ibudaverds_i_taep_17_ar/",
+  "title": "Mesta lækkun íbúðaverðs í tæp 17 ár",
+  "sum": "Velta á íbúðamarkaði var um 14% minni á fyrstu ellefu mánuðum ársins en á sama tímabili í fyrra, samkvæmt nýrri Hagsjá Landsbankans.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-16T19:16:11.044462+00:00",
+  "id": 1
+ },
+ "57cd093e2d74a197": {
+  "region": "Landið allt",
+  "type": "Íbúðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "Vísir – allt",
+  "date": "2026-12-16",
+  "url": "https://www.visir.is/g/20262978431d/hvad-med-thau-sem-vilja-kaupa-",
+  "title": "Hvað með þau sem vilja kaupa?",
+  "sum": "Ríkisstjórnin hefur kynnt áform um stofnframlög til allt að 1.200 hagkvæmra leiguíbúða. Það eru meira en tvöfalt fleiri íbúðir en fengið hafa stofnframlög á ári að meðaltali frá því almenna íbúðakerfinu var komið á.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-16T19:16:11.044462+00:00",
+  "id": 2
+ },
+ "42f42cf34dee9715": {
+  "region": "Höfuðborgarsvæðið",
+  "type": "Atvinna",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "Vísir – allt",
+  "date": "2026-12-16",
+  "url": "https://www.visir.is/g/20262978252d/vilja-byggja-badlaug-i-reykjavik",
+  "title": "Vilja byggja baðlaug í Reykja­vík",
+  "sum": "Til skoðunar er að byggja baðtengda ferðaþjónustu með laugum og saunu við Langavatn í Reykjavík. Byggingaraðilar fá þó ekki að reisa hótel líkt og vonast var til upphaflega.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-16T19:16:11.044462+00:00",
+  "id": 3
+ },
+ "53043ce9f4d3f8f2": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "RÚV – fréttir",
+  "date": "2026-12-16",
+  "url": "https://www.ruv.is/frettir/innlent/2026-12-16-fjarmala-og-heilbrigdisinnvidir-i-haettu-vegna-oryggisgalla-496124/",
+  "title": "Fjármála- og heilbrigðisinnviðir í hættu vegna öryggisgalla",
+  "sum": "Fjármála- og heilbrigðisinnviðir um allan heim, þar á meðal á Íslandi, nýta Oracle-gagnagrunnskerfið sem alvarlegur öryggisgalli uppgötvaðist hjá í gær.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-16T19:16:11.044462+00:00",
+  "id": 4
+ },
+ "38b1960f9dae585c": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "RÚV – fréttir",
+  "date": "2026-12-16",
+  "url": "https://www.ruv.is/frettir/innlent/2026-12-16-alvarlegur-veikleiki-i-hugbunadi-sem-innvidir-reida-sig-a-496117/",
+  "title": "Alvarlegur veikleiki í hugbúnaði sem innviðir reiða sig á",
+  "sum": "Tölvuþrjótar geta án innskráningar náð stjórn á netþjónum hjá mörgum fyrirtækjum og stofnunum vegna alvarlegs veikleika í Oracle-gagnagrunni, segir netöryggisfyrirtækið Syndis. Oracle er víða í mikilvægum innviðum og kerfum.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-16T19:16:11.044462+00:00",
+  "id": 5
+ },
+ "89934ae2363ed0fb": {
+  "region": "Landið allt",
+  "type": "Íbúðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-16",
+  "url": "https://byggingar.is/pall-edwald-styrir-reir-ibudafelagi/?utm_source=rss&utm_medium=rss&utm_campaign=pall-edwald-styrir-reir-ibudafelagi",
+  "title": "Páll Edwald stýrir Reir íbúðafélagi",
+  "sum": "Páll Edwald stýrir Reir íbúðafélagi „Mikil eftir­spurn er eftir hag­kvæmu leigu­húsnæði og tel ég að félagið geti gegnt mikilvægu hlut­verki í að mæta þeirri þörf.“ Stjórn Reirs íbúðafélags hses. hefur ráðið Pál Edwald í starf framkvæmdastj",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-16T19:16:11.044462+00:00",
+  "id": 6
+ },
+ "74414031632d45f2": {
+  "region": "Höfuðborgarsvæðið",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Suðurverk",
+   "Loftorka"
+  ],
+  "status": "Verklok",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-16",
+  "url": "https://byggingar.is/sudurverk-og-loftorka-ljuka-framkvaemdum-vid-thridja-afanga-arnarnesvegar/?utm_source=rss&utm_medium=rss&utm_campaign=sudurverk-og-loftorka-ljuka-framkvaemdum-vid-thridja-afanga-arnarnesvegar",
+  "title": "Suðurverk og Loftorka ljúka framkvæmdum við þriðja áfanga Arnarnesvegar",
+  "sum": "Suðurverk og Loftorka ljúka framkvæmdum við þriðja áfanga Arnarnesvegar Þriðji og síðasti áfangi Arnarnesvegar, milli Rjúpnavegar og Breiðholtsbrautar, var formlega opnaður þriðjudaginn 15. desember 2026 við hátíðlega athöfn á nýrri brú yfi",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-16T19:16:11.044462+00:00",
+  "id": 7
+ },
+ "d89e295193216f8c": {
+  "region": "Vestfirðir",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "Bæjarins besta – Vestfirðir",
+  "date": "2026-12-16",
+  "url": "https://bb.is/2026/12/skyringavidraedur-samkeppnisvidraedur-en-engar-samningavidraedur/",
+  "title": "Skýringaviðræður, samkeppnisviðræður en engar samningaviðræður",
+  "sum": "Sagan endalausa heldur áfram. Nú hafa borist fréttir í véfréttastíl af stöðu mála varðandi vegagerð í Gufudalssveitinni; sum sé þverun Djúpafjarðar og brúargerð. Og svona til upprifjunar læt ég fylgja með stutt yfirlit yfir framkvæmdaáformi",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-16T19:16:11.044462+00:00",
+  "id": 8
  }
 }
