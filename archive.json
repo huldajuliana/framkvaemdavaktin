@@ -36298,5 +36298,47 @@
   "tsort": "",
   "first_seen": "2026-12-16T04:05:42.366457+00:00",
   "id": 10
+ },
+ "925cddde50a0a18e": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "mbl.is – innlent",
+  "date": "2026-12-16",
+  "url": "https://www.mbl.is/frettir/innlent/2026/12/16/rikisstjornin_margsaga_um_passann/",
+  "title": "Ríkisstjórnin margsaga um passann",
+  "sum": "Guðrún Hafsteinsdóttir formaður Sjálfstæðisflokksins gagnrýnir harðlega fyrirhugað náttúru- og innviðagjald, svokallaðan náttúrupassa. Hún segir það misráðna skattlagningu sem muni draga úr ferðamennsku, fjárfestingum og atvinnuuppbyggingu ",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-16T06:21:48.997562+00:00",
+  "id": 1
+ },
+ "88bd19b85670e723": {
+  "region": "Suðurnes",
+  "type": "Íbúðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "mbl.is – innlent",
+  "date": "2026-12-16",
+  "url": "https://www.mbl.is/frettir/innlent/2026/12/16/laekka_fasteignaskatta_og_bjoda_gjaldfrjalsan_leiks/",
+  "title": "Lækka fasteignaskatta og bjóða gjaldfrjálsan leikskóla í 30 tíma",
+  "sum": "Reykjanesbær hyggst lækka fasteignaskatta á íbúðarhúsnæði, taka upp 30 klukkustunda gjaldfrjálsa leikskóladvöl og verja milljörðum króna í uppbyggingu innviða á næsta ári.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-16T06:21:48.997562+00:00",
+  "id": 2
  }
 }
