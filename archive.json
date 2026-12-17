@@ -36889,5 +36889,68 @@
   "tsort": "",
   "first_seen": "2026-12-17T15:36:12.029971+00:00",
   "id": 16
+ },
+ "fcca5f94da8a4ed8": {
+  "region": "Norðurland eystra",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "mbl.is – innlent",
+  "date": "2026-12-17",
+  "url": "https://www.mbl.is/frettir/innlent/2026/12/17/landsvirkjun_slitur_samningi_sinum_vid_pcc/",
+  "title": "Landsvirkjun slítur samningi sínum við PCC",
+  "sum": "Landsvirkjun og PCC hafa slitið langtímaraforkusamningi félaganna vegna reksturs kísilmálmvers PCC á Bakka við Húsavík. Gengið hefur verið frá fullnaðaruppgjöri vegna samningsins.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-17T18:13:55.166552+00:00",
+  "id": 1
+ },
+ "e9fa27d2d9a116b1": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "Vísir – allt",
+  "date": "2026-12-17",
+  "url": "https://www.visir.is/g/20262979218d/skoli-fyrir-800-nemendur-i-stad-stukunnar",
+  "title": "Skóli fyrir 800 nem­endur í stað stúkunnar",
+  "sum": "Borgarráð samþykkti í dag að hefja innkaupaferli vegna niðurrifs stúkunnar við Laugardalslaug. Samhliða því var samþykkt að hefja undirbúningu að byggingu unglingaskóla fyrir allt að 800 nemendur á lóðinni.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-17T18:13:55.166552+00:00",
+  "id": 2
+ },
+ "34104ac9028559e2": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "RÚV – fréttir",
+  "date": "2026-12-17",
+  "url": "https://www.ruv.is/frettir/innlent/2026-12-17-kapphlaup-um-raforkuna-a-bakka-496257/",
+  "title": "Kapphlaup um raforkuna á Bakka",
+  "sum": "Landsvirkjun og PCC á Bakka hafa slitið raforkusamningi sínum. PCC lokaði kísilmálmveri sínu í júlí árið 2025 vegna erfiðra markaðsaðstæðna. Um 150 manns misstu vinnuna. Landsvirkjun er í viðræðum við fjölmarga um kaup á orkunni.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-17T18:13:55.166552+00:00",
+  "id": 3
  }
 }
