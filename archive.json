@@ -36551,5 +36551,343 @@
   "tsort": "",
   "first_seen": "2026-12-16T21:33:04.934196+00:00",
   "id": 2
+ },
+ "9ce49c079d71d622": {
+  "region": "Landið allt",
+  "type": "Íbúðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "Vísir – allt",
+  "date": "2026-12-17",
+  "url": "https://www.visir.is/g/20262978998d/kaupendur-og-seljendur-ekki-nad-saman-thratt-fyrir-kolnun",
+  "title": "Kaup­endur og selj­endur ekki náð saman þrátt fyrir kólnun",
+  "sum": "Íbúðaverð hefur ekki lækkað jafn mikið milli mánaða í sautján ár. Þá heldur atvinnuleysi í byggingariðnaði áfram að aukast. Yfirhagfræðingur Húsnæðis- og mannvirkjastofnunar telur líkur á að fasteignamarkaðurinn kólni enn frekar á næsta ári",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-17T15:36:12.029971+00:00",
+  "id": 1
+ },
+ "cba0d09723325d56": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "Vísir – allt",
+  "date": "2026-12-17",
+  "url": "https://www.visir.is/g/20262978287d/tiu-hlutir-sem-thu-vissir-ekki-um-astu-fjeldsted",
+  "title": "Tíu hlutir sem þú vissir ekki um Ástu Fjeldsted",
+  "sum": "Ásta Sigríður Fjeldsted var nýverið ráðin forstjóri Landsvirkjunar, fyrsta konan til að gegna starfinu í sögu fyrirtækisins, en hún hefur komið víða við í íslensku viðskiptalífi á síðustu árum. Það er þó ýmislegt sem fólk veit ekki um Ástu ",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-17T15:36:12.029971+00:00",
+  "id": 2
+ },
+ "a714f7101453b842": {
+  "region": "Landið allt",
+  "type": "Íbúðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "Vísir – allt",
+  "date": "2026-12-17",
+  "url": "https://www.visir.is/g/20262978842d/fjarlogin-samansafn-af-bokhaldsbrellum-og-rikid-ber-abyrgd-a-haum-voxtum",
+  "title": "Fjár­lögin „saman­safn af bók­halds­brellum“ og ríkið ber á­byrgð á háum vöxtum",
+  "sum": "Forstöðumaður fjárfestinga hjá Sjóvá segir að raunveruleg innspýting ríkissjóðs inn í hagkerfið á næsta ári nemi um 120 milljörðum króna, þrátt fyrir tal stjórnvalda um mikilvægi núllsins. Hann telur áform um stuðning við 1.200 leiguíbúðir ",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-17T15:36:12.029971+00:00",
+  "id": 3
+ },
+ "90f47c0d416a4490": {
+  "region": "Höfuðborgarsvæðið",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "Vísir – allt",
+  "date": "2026-12-17",
+  "url": "https://www.visir.is/g/20262978822d/ingolfshofdi-verdur-i-nyju-hverfi-vid-ellidaarvog",
+  "title": "Ingólfs­höfði verður í nýju hverfi við Elliðaárvog",
+  "sum": "Ný gata á stærsta þróunar- og uppbyggingarsvæði Reykjavíkur við Elliðaárvog fær heitið Ingólfshöfði. Nefnd sem gerði tillögu um nafnið taldi rétt að sækja í þekkt örnefni höfða á Íslandi frekar en að tengja það við iðnað.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-17T15:36:12.029971+00:00",
+  "id": 4
+ },
+ "dad5aa0022cb44a1": {
+  "region": "Höfuðborgarsvæðið",
+  "type": "Íbúðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Reykjavíkurborg (verkkaupi)"
+  ],
+  "status": "Skipulag",
+  "src": "Vísir – allt",
+  "date": "2026-12-17",
+  "url": "https://www.visir.is/g/20262978837d/framkvaemdastjori-fasteignafelags-i-skipulagsrad-borgarinnar",
+  "title": "Fram­kvæmda­stjóri fasteignafélags í skipulagsráð borgarinnar",
+  "sum": "Nýbakaður framkvæmdastjóri fasteignafélags sem vinnur að uppbyggingu íbúða í Reykjavík var kosinn í umhverfis- og skipulagsráð Reykjavíkurborgar sama dag og tilkynnt var um ráðningu hans. Hann tekur við sætinu í ráðinu af föður sínum.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-17T15:36:12.029971+00:00",
+  "id": 5
+ },
+ "4d6970acc8a079fa": {
+  "region": "Landið allt",
+  "type": "Íbúðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "Vísir – allt",
+  "date": "2026-12-17",
+  "url": "https://www.visir.is/g/20262978791d/fasteignamarkadurinn-sjaldan-verid-kaldari",
+  "title": "Fast­eigna­markaðurinn sjaldan verið kaldari",
+  "sum": "Íbúðaverð lækkaði um 2,17 prósent milli mánaða í nóvember sem er mesta lækkunin í sautján ár. Fasteignasalar eru svartsýnir og telja markaðinn afar kaldan. Íbúðaverð hefur nú lækkað að raunvirði sextán mánuði í röð.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-17T15:36:12.029971+00:00",
+  "id": 6
+ },
+ "1e417b4ec3a157f3": {
+  "region": "Landið allt",
+  "type": "Íbúðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "RÚV – fréttir",
+  "date": "2026-12-17",
+  "url": "https://www.ruv.is/frettir/innlent/2026-12-17-sveitarfelog-thurfi-ad-laekka-gjold-og-sedlabankinn-ad-huga-ad-lanthegaskilyrdum-496252/",
+  "title": "Sveitarfélög þurfi að lækka gjöld og Seðlabankinn að huga að lánþegaskilyrðum",
+  "sum": "Tveir af hverjum þremur byggingarverktökum hafa hætt við, frestað eða stöðvað framkvæmdir við íbúðarverkefni á síðustu tólf mánuðum, samkvæmt nýrri greiningu Samtaka iðnaðarins.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-17T15:36:12.029971+00:00",
+  "id": 7
+ },
+ "84baa748a47df25d": {
+  "region": "Landið allt",
+  "type": "Íbúðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "RÚV – fréttir",
+  "date": "2026-12-17",
+  "url": "https://www.ruv.is/frettir/innlent/2026-12-17-faerri-kaupa-ibudir-og-fleiri-fresta-eda-haetta-vid-byggingu-theirra-496231/",
+  "title": "Færri kaupa íbúðir og fleiri fresta eða hætta við byggingu þeirra",
+  "sum": "Minni sala, hærri vextir og ýmsir skattar og gjöld hafa orðið til þess að byggingaverktakar hafa dregið úr framkvæmdum. Fimmtungi færri íbúðir seldust í október en á sama tíma í fyrra.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-17T15:36:12.029971+00:00",
+  "id": 8
+ },
+ "011834d10960f6d1": {
+  "region": "Suðurnes",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "RÚV – fréttir",
+  "date": "2026-12-17",
+  "url": "https://www.ruv.is/frettir/innlent/2026-12-17-hefja-vinnu-vid-nytt-adalskipulag-grindavikurbaejar-496228/",
+  "title": "Hefja vinnu við nýtt aðalskipulag Grindavíkurbæjar",
+  "sum": "Bæjarstjórn Grindavíkur heldur ótrauð áfram við endurreisn bæjarins. Nýtt áhættumat var kynnt í gær. Óhætt er að búa og starfa í Grindavík samkvæmt matinu, líka ef þarf að rýma.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-17T15:36:12.029971+00:00",
+  "id": 9
+ },
+ "cd36099d78d5fd18": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Verklok",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-17",
+  "url": "https://byggingar.is/steypu-bruarstopla-fossvogsbruar-lokid-i-pollandi/?utm_source=rss&utm_medium=rss&utm_campaign=steypu-bruarstopla-fossvogsbruar-lokid-i-pollandi",
+  "title": "Steypu brúarstöpla Fossvogsbrúar lokið í Póllandi",
+  "sum": "Steypu brúarstöpla Fossvogsbrúar lokið í Póllandi Smíði Fossvogsbrúar, Öldu, gengur vel í Póllandi þótt sjóframkvæmdum við brúna á Íslandi sé lokið á þessu ári. Samkvæmt nýrri tilkynningu Borgarlínunnar hefur steypu allra fjögurra brúarstöp",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-17T15:36:12.029971+00:00",
+  "id": 10
+ },
+ "ba99c3b9b51d590e": {
+  "region": "Suðurnes",
+  "type": "Íbúðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Í byggingu",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-17",
+  "url": "https://byggingar.is/allt-ad-270-nyjar-ibudir-risa-a-asbru-deiliskipulag-tekid-gildi/?utm_source=rss&utm_medium=rss&utm_campaign=allt-ad-270-nyjar-ibudir-risa-a-asbru-deiliskipulag-tekid-gildi",
+  "title": "Allt að 270 nýjar íbúðir rísa á Ásbrú – deiliskipulag tekið gildi",
+  "sum": "Allt að 270 nýjar íbúðir rísa á Ásbrú – deiliskipulag tekið gildi Nýtt deiliskipulag Suðurbrautarreits á Ásbrú í Reykjanesbæ hefur tekið lögformlegt gildi. Þar er gert ráð fyrir umfangsmikilli uppbyggingu íbúðarhúsnæðis á næstu árum. Verkef",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-17T15:36:12.029971+00:00",
+  "id": 11
+ },
+ "6f9ed01755121e73": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Vegagerðin (verkkaupi)"
+  ],
+  "status": "Skipulag",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-17",
+  "url": "https://byggingar.is/gera-tharf-vid-burdarkapal-bruarinnar-yfir-jokulsa-a-fjollum-eftir-akeyrslu/?utm_source=rss&utm_medium=rss&utm_campaign=gera-tharf-vid-burdarkapal-bruarinnar-yfir-jokulsa-a-fjollum-eftir-akeyrslu",
+  "title": "Gera þarf við burðarkapal brúarinnar yfir Jökulsá á Fjöllum eftir ákeyrslu",
+  "sum": "Gera þarf við burðarkapal brúarinnar yfir Jökulsá á Fjöllum eftir ákeyrslu Vegagerðin undirbýr viðgerð á hengibrúnni yfir Jökulsá á Fjöllum við Grímsstaði eftir að flutningabifreið með jarðýtu á palli rakst á einn af burðarköplum brúarinnar",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-17T15:36:12.029971+00:00",
+  "id": 12
+ },
+ "720ee88538dc2365": {
+  "region": "Höfuðborgarsvæðið",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-17",
+  "url": "https://byggingar.is/nyja-hafnarhusid-byggt-i-sundahofn/?utm_source=rss&utm_medium=rss&utm_campaign=nyja-hafnarhusid-byggt-i-sundahofn",
+  "title": "Nýja Hafnarhúsið byggt í Sundahöfn",
+  "sum": "Nýja Hafnarhúsið byggt í Sundahöfn Undirbúningur að byggingu nýs Hafnarhúss á Skarfabakka í Sundahöfn er kominn á fullan skrið. Skipulagsfulltrúi Reykjavíkur tók nýlega til umfjöllunar umsókn Faxaflóahafna sf. um breytingu á deiliskipulagi ",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-17T15:36:12.029971+00:00",
+  "id": 13
+ },
+ "0f0d07a3cad7b37c": {
+  "region": "Vestfirðir",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Ístak",
+   "ÞG verk",
+   "Vegagerðin (verkkaupi)"
+  ],
+  "status": "Í byggingu",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-17",
+  "url": "https://byggingar.is/ny-tilbod-thg-verktaka-og-istaks-i-bru-i-gufudalssveit-komin-til-skodunar/?utm_source=rss&utm_medium=rss&utm_campaign=ny-tilbod-thg-verktaka-og-istaks-i-bru-i-gufudalssveit-komin-til-skodunar",
+  "title": "Ný tilboð ÞG verktaka og Ístaks í brú í Gufudalssveit komin til skoðunar",
+  "sum": "Ný tilboð ÞG verktaka og Ístaks í brú í Gufudalssveit komin til skoðunar Ný tilboð voru opnuð föstudaginn 11. desember 2026 í byggingu brúar yfir Djúpafjörð og lagningu Vestfjarðavegar um Gufudalssveit. Báðir fyrri bjóðendur, ÞG verktakar e",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-17T15:36:12.029971+00:00",
+  "id": 14
+ },
+ "d8ff5a0ed682d0ba": {
+  "region": "Landið allt",
+  "type": "Íbúðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "Bæjarins besta – Vestfirðir",
+  "date": "2026-12-17",
+  "url": "https://bb.is/2026/12/ibudaverd-fjolbyli-a-landsbyggdinni-haekkad-mest/",
+  "title": "Íbúðaverð: fjölbýli á landsbyggðinni hækkað mest",
+  "sum": "Árshækkun íbúðaverðs mældist 0,27 prósent í nóvember. Samkvæmt upplýsingum frá Hagstofu Íslands mældist verðbólga 5,8 prósent í nóvember og því hefur íbúðaverð lækkað um 5,26 prósent að raunvirði síðastliðna tólf mánuði. Þetta kemur fram á ",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-17T15:36:12.029971+00:00",
+  "id": 15
+ },
+ "da0d433491ab678c": {
+  "region": "Vestfirðir",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "Bæjarins besta – Vestfirðir",
+  "date": "2026-12-17",
+  "url": "https://bb.is/2026/12/isafjordur-fuglatjorn-ekki-i-adalskipulag/",
+  "title": "Ísafjörður : fuglatjörn ekki í aðalskipulag",
+  "sum": "Skipulags- og mannvirkjanefnd Ísafjarðarbæjar afgreiddi lok í fyrradag 6 ára gamalt erindi Björns Davíðssonar um fuglatjörn í Skutulsfirði. Björn sendi erindið í desember 2020 og í janúar 2021 var því vísað til nefndarinnar. Minnisblað skip",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-17T15:36:12.029971+00:00",
+  "id": 16
  }
 }
