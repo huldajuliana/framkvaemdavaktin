@@ -37141,5 +37141,89 @@
   "tsort": "",
   "first_seen": "2026-12-18T15:34:51.844452+00:00",
   "id": 8
+ },
+ "ebdb8d755989ff06": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Útboð",
+  "src": "mbl.is – innlent",
+  "date": "2026-12-18",
+  "url": "https://www.mbl.is/frettir/innlent/2026/12/18/verkis_og_ramboll_kaerdu_utbod_borgarlinu/",
+  "title": "Verkís og Rambøll kærðu útboð borgarlínu",
+  "sum": "Verkfræðistofurnar Verkís og Rambøll hafa kært ákvörðun Betri samgangna ohf. og Veitna ohf. um að velja tilboð þriggja annarra verkfræðistofa í útboði á rammasamningi um hönnun borgarlínunnar.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-18T17:59:19.684927+00:00",
+  "id": 1
+ },
+ "81865ee3bfc8a879": {
+  "region": "Höfuðborgarsvæðið",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Útboð",
+  "src": "mbl.is – innlent",
+  "date": "2026-12-18",
+  "url": "https://www.mbl.is/frettir/innlent/2026/12/18/sex_milljarda_tilbod_stodst_ekki_krofur/",
+  "title": "Sex milljarða tilboð stóðst ekki kröfur",
+  "sum": "Kærunefnd útboðsmála hefur fellt úr gildi ákvörðun Nýs Landspítala ohf. um að taka rúmlega sex milljarða króna tilboði í frágang rafkerfa í meðferðarkjarna nýs Landspítala við Hringbraut. Taldi nefndin tilboðið ekki samræmast skýrum fyrirmæ",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-18T17:59:19.684927+00:00",
+  "id": 2
+ },
+ "7a37089d75a8b08f": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "Vísir – allt",
+  "date": "2026-12-18",
+  "url": "https://www.visir.is/g/20262979860d/arangurinn-sem-vid-sjaum",
+  "title": "Árangurinn sem við sjáum",
+  "sum": "Það var ósköp venjulegur mánudagur í lok nóvember þegar ég gekk inn í matsal Brúarskóla í hádeginu. Grár himinn og lítil birta. Nemendur og starfsfólk hugsuðu sennilega til aðventunnar sem var handan við hornið og til jólaljósanna sem senn ",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-18T17:59:19.684927+00:00",
+  "id": 3
+ },
+ "11e58b1c75bc0a53": {
+  "region": "Höfuðborgarsvæðið",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Í byggingu",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-18",
+  "url": "https://byggingar.is/framkvaemdir-vid-oddfellowhusid-i-urridaholti-i-fullum-gangi/?utm_source=rss&utm_medium=rss&utm_campaign=framkvaemdir-vid-oddfellowhusid-i-urridaholti-i-fullum-gangi",
+  "title": "Framkvæmdir við Oddfellowhúsið í Urriðaholti í fullum gangi",
+  "sum": "Framkvæmdir við Oddfellowhúsið í Urriðaholti í fullum gangi Framkvæmdum við nýtt regluheimili Oddfellowreglunnar í Urriðaholti í Garðabæ miðar vel áfram og er nú unnið af krafti við innanhússfrágang og klæðningu hússins. Samkvæmt nýrri tilk",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-18T17:59:19.684927+00:00",
+  "id": 4
  }
 }
