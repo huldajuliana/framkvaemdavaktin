@@ -36952,5 +36952,194 @@
   "tsort": "",
   "first_seen": "2026-12-17T18:13:55.166552+00:00",
   "id": 3
+ },
+ "bee442c0a1c773d5": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Útboð",
+  "src": "mbl.is – innlent",
+  "date": "2026-12-18",
+  "url": "https://www.mbl.is/frettir/innlent/2026/12/18/fjorar_arkitektastofur_fa_rumar_170_milljonir_fra_r/",
+  "title": "Fjórar arkitektastofur fá rúmar 170 milljónir frá ríkinu",
+  "sum": "Íslenska ríkið og Framkvæmdasýslan voru í dag dæmd til að greiða fjórum arkitektastofum um 170 milljónir króna í skaðabætur í kjölfar þess að hætt var við útboð fyrir nýtt hús löggæslu- og viðbragðsaðila.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-18T15:34:51.844452+00:00",
+  "id": 1
+ },
+ "991594bdf0f46387": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Útboð",
+  "src": "Vísir – allt",
+  "date": "2026-12-18",
+  "url": "https://www.visir.is/g/20262979617d/hofdu-betur-gegn-rikinu-og-fa-rumar-170-milljonir",
+  "title": "Höfðu betur gegn ríkinu og fá rúmar 170 milljónir",
+  "sum": "Fjórar arkitektastofur fá samtals rúmar 170 milljónir króna frá íslenska ríkinu og Framkvæmdasýslunni eftir útboð fyrir nýtt hús löggæslu- og viðbragðsaðila. Ekki var gert ráð fyrir fjármagni í fjármálaáætlun ríkisins og því varð ekkert af ",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-18T15:34:51.844452+00:00",
+  "id": 2
+ },
+ "2436dd430dc63e00": {
+  "region": "Landið allt",
+  "type": "Íbúðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "Vísir – allt",
+  "date": "2026-12-18",
+  "url": "https://www.visir.is/g/20262979616d/othreytandi-vid-ad-laga-island-og-leynivinaleikur-a-adventunni",
+  "title": "Ó­þreytandi við að laga Ís­land og leyni­vina­leikur á að­ventunni",
+  "sum": "Ríkisstjórnin hefur komist að því lausnin á stöðunni á fasteignamarkaði, sem einkennist af allt of miklu framboði íbúða miðað við eftirspurn og sölutregðu vegna efnahagsástandsins, felist í því að byggja enn fleiri íbúðir.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-18T15:34:51.844452+00:00",
+  "id": 3
+ },
+ "aeee3719e91099d5": {
+  "region": "Höfuðborgarsvæðið",
+  "type": "Íbúðir",
+  "scale": "Miðlungs",
+  "scaleFig": "65 íbúðir",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "Vísir – allt",
+  "date": "2026-12-18",
+  "url": "https://www.visir.is/g/20262979493d/buseti-kaerir-kjotvinnslu-i-graena-gimaldinu",
+  "title": "Bú­seti kærir kjöt­vinnslu í Græna gímaldinu",
+  "sum": "Búseti húsnæðissamvinnufélag hefur kært ákvörðun Heilbrigðiseftirlits Reykjavíkur um að starfrækja megi kjötvinnslu í vöruskemmu við Álfabakka sem oftast er kölluð „Græna gímaldið“. Félagið á 65 íbúðir í næsta húsi við gímaldið.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-18T15:34:51.844452+00:00",
+  "id": 4
+ },
+ "56236579f63773d8": {
+  "region": "Höfuðborgarsvæðið",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Í byggingu",
+  "src": "Vísir – allt",
+  "date": "2026-12-17",
+  "url": "https://www.visir.is/g/20262979249d/sjadu-thjodarhollina-sem-vard-ekki-fyrir-valinu",
+  "title": "Sjáðu þjóðarhöllina sem varð ekki fyrir valinu",
+  "sum": "Þjóðarhöllin rís í Laugardal í Reykjavík á næstu árum en hún verður fjölnota mannvirki fyrir íþróttir, menningu, kennslu og viðburði og uppfyllir kröfur um aðbúnað alþjóðlegra kappleikja innanhúss. Nú vitum við meira um tillöguna sem varð e",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-18T15:34:51.844452+00:00",
+  "id": 9
+ },
+ "ef69bafc90461e50": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "RÚV – fréttir",
+  "date": "2026-12-18",
+  "url": "https://www.ruv.is/frettir/innlent/2026-12-18-erfid-akstursskilyrdi-a-nordurlandi-undanfarnar-vikur-496362/",
+  "title": "Erfið akstursskilyrði á Norðurlandi undanfarnar vikur",
+  "sum": "Flughált hefur verið á vegum á Norðurlandi undanfarið og sérstaklega erfiðar akstursaðstæður. Ekki hefur verið dregið úr fé til hálkuvarna, segir upplýsingafulltrúi Vegagerðarinnar.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-18T15:34:51.844452+00:00",
+  "id": 5
+ },
+ "be1c44ce6d91a763": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "RÚV – fréttir",
+  "date": "2026-12-18",
+  "url": "https://www.ruv.is/frettir/innlent/2026-12-18-orkuveitan-tekur-vid-undirbuningi-vindorkuvers-496325/",
+  "title": "Orkuveitan tekur við undirbúningi vindorkuvers",
+  "sum": "Orkuveitan hyggst kaupa fyrirtækið EM Orku sem hefur undirbúið byggingu vindorkuvirkjunar í Reykhólasveit.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-18T15:34:51.844452+00:00",
+  "id": 6
+ },
+ "844b144e2d942852": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Ístak"
+  ],
+  "status": "Skipulag",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-18",
+  "url": "https://byggingar.is/istak-afram-staerst-verktakafyrirtaekja-tap-islenskra-adalverktaka-mest/?utm_source=rss&utm_medium=rss&utm_campaign=istak-afram-staerst-verktakafyrirtaekja-tap-islenskra-adalverktaka-mest",
+  "title": "Ístak áfram stærst verktakafyrirtækja – tap Íslenskra aðalverktaka mest",
+  "sum": "Ístak áfram stærst verktakafyrirtækja – tap Íslenskra aðalverktaka mest Afkoma stærstu byggingar- og verktakafyrirtækja landsins versnaði á árinu 2025. Samanlagðar tekjur þeirra drógust saman að raunvirði og hagnaðarhlutfall lækkaði. Þetta ",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-18T15:34:51.844452+00:00",
+  "id": 7
+ },
+ "4b16a41d6c0d27a8": {
+  "region": "Vestfirðir",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Vegagerðin (verkkaupi)"
+  ],
+  "status": "Útboð",
+  "src": "Bæjarins besta – Vestfirðir",
+  "date": "2026-12-18",
+  "url": "https://bb.is/2026/12/djupifjordur-skyringarvidraedur-enn-i-gangi/",
+  "title": "Djúpifjörður: skýringarviðræður enn í gangi",
+  "sum": "Skýringarviðræður Vegagerðarinnar við tvo bjóðendur í brúarsmíði yfir Djúpafjörð eru enn í gangi og ekkert að frétta enn sem komið er. Tilboðin voru opnuð á föstudaginn í síðustu viku og hófust skýringarviðræður og var búist við að þeim lyk",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-18T15:34:51.844452+00:00",
+  "id": 8
  }
 }
