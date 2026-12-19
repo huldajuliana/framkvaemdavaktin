@@ -37225,5 +37225,110 @@
   "tsort": "",
   "first_seen": "2026-12-18T17:59:19.684927+00:00",
   "id": 4
+ },
+ "f26edb6552df4096": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "Vísir – allt",
+  "date": "2026-12-19",
+  "url": "https://www.visir.is/g/20262980140d/lettari-lausn-fyrir-betri-almenningssamgongur",
+  "title": "Léttari lausn fyrir betri al­mennings­sam­göngur",
+  "sum": "Hvers vegna BRT-Lite er skynsamlegri kostur en Borgarlínan",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-19T14:51:56.813893+00:00",
+  "id": 1
+ },
+ "e23344784c7f4bb2": {
+  "region": "Höfuðborgarsvæðið",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Útboð",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-19",
+  "url": "https://byggingar.is/opnun-utbods-i-rafkerfi-medferdarkjarnans-laegsta-tilbod-186-undir-aaetlun/?utm_source=rss&utm_medium=rss&utm_campaign=opnun-utbods-i-rafkerfi-medferdarkjarnans-laegsta-tilbod-186-undir-aaetlun",
+  "title": "Opnun útboðs í rafkerfi meðferðarkjarnans – lægsta tilboð 18,6% undir áætlun",
+  "sum": "Opnun útboðs í rafkerfi meðferðarkjarnans – lægsta tilboð 18,6% undir áætlun Fjögur tilboð bárust í umfangsmikið útboð Nýs Landspítala ohf. (NLSH) vegna rafkerfa í meðferðarkjarna nýs Landspítala við Hringbraut. Tilboð voru opnuð þann 15. d",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-19T14:51:56.813893+00:00",
+  "id": 2
+ },
+ "1cdac3dfc5476cc5": {
+  "region": "Höfuðborgarsvæðið",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "14.000 m²",
+  "verk": [
+   "ÞG verk"
+  ],
+  "status": "Í byggingu",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-19",
+  "url": "https://byggingar.is/innanhussframkvaemdir-vid-medferdarkjarna-nys-landspitala-i-fullum-gangi/?utm_source=rss&utm_medium=rss&utm_campaign=innanhussframkvaemdir-vid-medferdarkjarna-nys-landspitala-i-fullum-gangi",
+  "title": "Innanhússframkvæmdir við meðferðarkjarna Nýs Landspítala í fullum gangi",
+  "sum": "Innanhússframkvæmdir við meðferðarkjarna Nýs Landspítala í fullum gangi Framkvæmdum við meðferðarkjarna Nýs Landspítala við Hringbraut miðar áfram og er unnið að frágangi legudeilda, gjörgæsludeilda og annarra sérhæfðra rýma byggingarinnar.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-19T14:51:56.813893+00:00",
+  "id": 3
+ },
+ "70e245e47bd82fbc": {
+  "region": "Höfuðborgarsvæðið",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Útboð",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-19",
+  "url": "https://byggingar.is/kopavogsbaer-undirbyr-utbod-a-nyjum-knattspyrnuleikvangi-vid-korinn/?utm_source=rss&utm_medium=rss&utm_campaign=kopavogsbaer-undirbyr-utbod-a-nyjum-knattspyrnuleikvangi-vid-korinn",
+  "title": "Kópavogsbær undirbýr útboð á nýjum knattspyrnuleikvangi við Kórinn",
+  "sum": "Kópavogsbær undirbýr útboð á nýjum knattspyrnuleikvangi við Kórinn Innkaupanefnd Kópavogsbæjar samþykkti á fundi sínum þann 14. desember 2026 að veita heimild til útboðs forvals fyrir samkeppnisútboð vegna fyrirhugaðs knattspyrnuleikvangs v",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-19T14:51:56.813893+00:00",
+  "id": 4
+ },
+ "d93ba25980b21e0a": {
+  "region": "Suðurnes",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-19",
+  "url": "https://byggingar.is/framkvaemdir-vid-3-afanga-stapaskola-hefjist-arid-2028/?utm_source=rss&utm_medium=rss&utm_campaign=framkvaemdir-vid-3-afanga-stapaskola-hefjist-arid-2028",
+  "title": "Framkvæmdir við 3. áfanga Stapaskóla hefjist árið 2028",
+  "sum": "Framkvæmdir við 3. áfanga Stapaskóla hefjist árið 2028 Stefnt er að því að framkvæmdir við þriðja áfanga Stapaskóla hefjist árið 2028. Fyrst á að ljúka framkvæmdum við Holtaskóla og Myllubakkaskóla og tryggja fulla fjármögnun verkefnisins. ",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-19T14:51:56.813893+00:00",
+  "id": 5
  }
 }
