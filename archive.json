@@ -37330,5 +37330,68 @@
   "tsort": "",
   "first_seen": "2026-12-19T14:51:56.813893+00:00",
   "id": 5
+ },
+ "1b76c2b8adb7b652": {
+  "region": "Höfuðborgarsvæðið",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Útboð",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-20",
+  "url": "https://byggingar.is/kaerunefnd-ogildir-val-a-sex-milljarda-tilbodi-i-rafkerfi-nys-landspitala/?utm_source=rss&utm_medium=rss&utm_campaign=kaerunefnd-ogildir-val-a-sex-milljarda-tilbodi-i-rafkerfi-nys-landspitala",
+  "title": "Kærunefnd ógildir val á sex milljarða tilboði í rafkerfi Nýs Landspítala",
+  "sum": "Kærunefnd ógildir val á sex milljarða tilboði í rafkerfi Nýs Landspítala Kærunefnd útboðsmála hefur fellt úr gildi ákvörðun Nýs Landspítala ohf. um að taka sameiginlegu tilboði Fagtækni hf., Raftákns ehf. og Víkingbáta ehf. í rafkerfi meðfe",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-20T15:01:12.563492+00:00",
+  "id": 1
+ },
+ "d761ff08905eec74": {
+  "region": "Höfuðborgarsvæðið",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Í byggingu",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-20",
+  "url": "https://byggingar.is/nidurrif-stukunnar-vid-laugardalslaug-aaetlad-400-milljonir/?utm_source=rss&utm_medium=rss&utm_campaign=nidurrif-stukunnar-vid-laugardalslaug-aaetlad-400-milljonir",
+  "title": "Niðurrif stúkunnar við Laugardalslaug áætlað 400 milljónir",
+  "sum": "Niðurrif stúkunnar við Laugardalslaug áætlað 400 milljónir Borgarráð Reykjavíkur samþykkti á fundi sínum þann 17. desember 2026 að heimila umhverfis- og skipulagssviði að hefja innkaupaferli vegna niðurrifs stúkumannvirkisins við Laugardals",
+  "tender": "",
+  "start": "janúar 2027",
+  "end": "",
+  "tsort": "2027-01",
+  "first_seen": "2026-12-20T15:01:12.563492+00:00",
+  "id": 2
+ },
+ "585338f98624e423": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Útboð",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-20",
+  "url": "https://byggingar.is/verkis-og-ramboll-kaerdu-honnunarutbod-borgarlinunnar/?utm_source=rss&utm_medium=rss&utm_campaign=verkis-og-ramboll-kaerdu-honnunarutbod-borgarlinunnar",
+  "title": "Verkís og Rambøll kærðu hönnunarútboð Borgarlínunnar",
+  "sum": "Verkís og Rambøll kærðu hönnunarútboð Borgarlínunnar Kærunefnd útboðsmála hefur aflétt stöðvun samningsgerðar vegna útboðs Betri samgangna ohf. og Veitna ohf. á rammasamningi um hönnunarþjónustu fyrir Borgarlínuna. Verkís hf. og danska ráðg",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-20T15:01:12.563492+00:00",
+  "id": 3
  }
 }
