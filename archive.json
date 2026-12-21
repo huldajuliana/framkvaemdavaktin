@@ -37666,5 +37666,26 @@
   "tsort": "",
   "first_seen": "2026-12-21T18:36:07.280249+00:00",
   "id": 13
+ },
+ "30e7ba69468f1ab7": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "mbl.is – viðskipti",
+  "date": "2026-12-21",
+  "url": "https://www.mbl.is/vidskipti/frettir/2026/12/21/hord_samkeppni_um_nordurljosin/",
+  "title": "Hörð samkeppni um norðurljósin",
+  "sum": "„Á tímabili var jafnvægi að nást í ferðaþjónustunni og sveiflan milli árstíða var orðin eðlileg. Nú er munurinn aftur að aukast sem þýðir að gera þarf betur í markaðsmálum. Kynna þarf Ísland betur sem áfangastað yfir vetrartímann, enda eru ",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-21T21:29:13.586340+00:00",
+  "id": 1
  }
 }
