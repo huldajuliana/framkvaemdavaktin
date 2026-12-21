@@ -37393,5 +37393,278 @@
   "tsort": "",
   "first_seen": "2026-12-20T15:01:12.563492+00:00",
   "id": 3
+ },
+ "39e5a25ba03a14c7": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "mbl.is – innlent",
+  "date": "2026-12-21",
+  "url": "https://www.mbl.is/frettir/innlent/2026/12/21/skraningu_funda_med_landsvirkjun_abotavant/",
+  "title": "Skráningu funda með Landsvirkjun ábótavant",
+  "sum": "Skráningu funda fjármála- og efnahagsráðherra með forstjóra Landsvirkjunar á árunum 2021 til mars 2025 er ábótavant. Ekki liggur fyrir skráning á fundum þeirra þar sem aðrir starfsmenn ráðuneytisins voru ekki viðstaddir og ekki liggur fyrir",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-21T18:36:07.280249+00:00",
+  "id": 1
+ },
+ "d7f85568016eb3a5": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Risa",
+  "scaleFig": "384 ma.kr.",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "mbl.is – viðskipti",
+  "date": "2026-12-21",
+  "url": "https://www.mbl.is/vidskipti/frettir/2026/12/21/litil_fasteignafelog_skulda_bonkunum_384_milljarda/",
+  "title": "Lítil fasteignafélög skulda bönkunum 384 milljarða",
+  "sum": "Útlán viðskiptabankanna til lítilla fasteignafélaga á höfuðborgarsvæðinu nema 383,6 milljörðum króna. Þá nema útlán til lítilla fyrirtækja í byggingarstarfsemi og mannvirkjagerð á sama svæði 223,1 milljarði króna.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-21T18:36:07.280249+00:00",
+  "id": 2
+ },
+ "f1a5f3f3833f602d": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Vegagerðin (verkkaupi)"
+  ],
+  "status": "Skipulag",
+  "src": "Vísir – allt",
+  "date": "2026-12-21",
+  "url": "https://www.visir.is/g/20262980880d/olafsfjardarmula-lokad-vegna-snjoflods",
+  "title": "Ólafs­fjarðar­múla lokað vegna snjóflóðs",
+  "sum": "Ólafsfjarðarmúla hefur verið lokað vegna snjóflóðs og mun vegurinn ekki opna aftur í dag. Vegagerðin hefur lýst yfir hættustigi vega þessa.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-21T18:36:07.280249+00:00",
+  "id": 3
+ },
+ "1f2450e93463cd8e": {
+  "region": "Vesturland",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "Vísir – allt",
+  "date": "2026-12-21",
+  "url": "https://www.visir.is/g/20262980704d/oheppilegt-en-bjartsynn-a-framhaldid",
+  "title": "Ó­heppi­legt, en bjart­sýnn á fram­haldið",
+  "sum": "Bæjarstjórinn á Akranesi segir óheppilegt að uppbyggingarverkefni á Sementsreitnum hafi lent í greiðsluerfiðleikum en er bjartsýnn á framhaldið. Arion banki tók yfir lóð á reitnum vegna erfiðleika byggingarfélagsins. Bæjarstjórinn segir mik",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-21T18:36:07.280249+00:00",
+  "id": 4
+ },
+ "319ec82ee4c88db6": {
+  "region": "Vesturland",
+  "type": "Íbúðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Útboð",
+  "src": "Vísir – allt",
+  "date": "2026-12-21",
+  "url": "https://www.visir.is/g/20262977832d/arion-tekur-yfir-fjolbylishusalod-vegna-krofu-upp-a-milljard",
+  "title": "Arion tekur yfir fjölbýlishúsalóð vegna kröfu upp á milljarð",
+  "sum": "Arion banki hefur tekið yfir fjölbýlishúsalóð með tæplega áttatíu fasteignanúmerum á Sementsreitnum á Akranesi. Kröfur vegna lóðarinnar námu tæpum milljarði króna samkvæmt auglýsingu um nauðungarsölu. Framkvæmdafélagið Sjávarsíðan sem kröfu",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-21T18:36:07.280249+00:00",
+  "id": 5
+ },
+ "32c719a94131b6f0": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Vegagerðin (verkkaupi)"
+  ],
+  "status": "Skipulag",
+  "src": "RÚV – fréttir",
+  "date": "2026-12-21",
+  "url": "https://www.ruv.is/frettir/innlent/2026-12-21-snjoflodahaetta-a-siglufjardarvegi-og-olafsfjardarmula-496605/",
+  "title": "Snjóflóðahætta á Siglufjarðarvegi og Ólafsfjarðarmúla",
+  "sum": "Vegagerðin hefur lýst yfir óvissustigi vegna snjóflóðahættu á Siglufjarðarvegi og Ólafsfjarðarmúla.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-21T18:36:07.280249+00:00",
+  "id": 6
+ },
+ "50c82f6cc71369c7": {
+  "region": "Norðurland eystra",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Vegagerðin (verkkaupi)"
+  ],
+  "status": "Skipulag",
+  "src": "RÚV – fréttir",
+  "date": "2026-12-21",
+  "url": "https://www.ruv.is/frettir/innlent/2026-12-21-flugvel-easyjet-snuid-vid-ekki-godur-ferdadagur-496594/",
+  "title": "Flugvél EasyJet snúið við — Ekki góður ferðadagur",
+  "sum": "Slæmt skyggni og hríðarveður urðu til þess að ekki var hægt að lenda flugvél EasyJet frá Manchester á Akureyrarflugvelli í morgun. Snjó kyngir niður á norðanverðu landinu og Vegagerðin segir þetta ekki góðan tíma til að ferðast milli landsh",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-21T18:36:07.280249+00:00",
+  "id": 7
+ },
+ "6be5859b34ad78b4": {
+  "region": "Austurland",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Í byggingu",
+  "src": "RÚV – fréttir",
+  "date": "2026-12-21",
+  "url": "https://www.ruv.is/frettir/innlent/2026-12-21-kornraekt-eykst-og-kornstodvar-risa-496571/",
+  "title": "Kornrækt eykst og kornstöðvar rísa",
+  "sum": "Stórhuga bændur á Fljótsdalshéraði hafa reist kornstöð til að geyma og þurrka fóðurkorn. Hægt er að geyma yfir 360 tonn í sílóunum. Kornrækt eykst og innviðir byggjast upp.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-21T18:36:07.280249+00:00",
+  "id": 8
+ },
+ "f76f46eabf199c0d": {
+  "region": "Austurland",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-21",
+  "url": "https://byggingar.is/fjardabyggd-samthykkir-814-milljonir-til-framkvaemda-vid-stridsarasafnid/?utm_source=rss&utm_medium=rss&utm_campaign=fjardabyggd-samthykkir-814-milljonir-til-framkvaemda-vid-stridsarasafnid",
+  "title": "Fjarðabyggð samþykkir 81,4 milljónir til framkvæmda við Stríðsárasafnið",
+  "sum": "Fjarðabyggð samþykkir 81,4 milljónir til framkvæmda við Stríðsárasafnið Bæjarstjórn Fjarðabyggðar samþykkti á fundi sínum 17. desember 2026 auknar fjárveitingar að fjárhæð 81,4 milljónir króna vegna niðurrifs fasteigna og fyrsta áfanga endu",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-21T18:36:07.280249+00:00",
+  "id": 9
+ },
+ "5a49bf95d51a80ab": {
+  "region": "Suðurland",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Útboð",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-21",
+  "url": "https://byggingar.is/landsvirkjun-bydur-ut-245-kv-haspennustrengi-fyrir-hvammsvirkjun/?utm_source=rss&utm_medium=rss&utm_campaign=landsvirkjun-bydur-ut-245-kv-haspennustrengi-fyrir-hvammsvirkjun",
+  "title": "Landsvirkjun býður út 245 kV háspennustrengi fyrir Hvammsvirkjun",
+  "sum": "Landsvirkjun býður út 245 kV háspennustrengi fyrir Hvammsvirkjun Landsvirkjun hefur auglýst eftir tilboðum í hönnun, framleiðslu, prófanir og afhendingu háspennustrengja og tilheyrandi rafbúnaðar fyrir nýja Hvammsvirkjun í Þjórsá. Verkið er",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-21T18:36:07.280249+00:00",
+  "id": 10
+ },
+ "31937f12fbdf1127": {
+  "region": "Norðurland eystra",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-21",
+  "url": "https://byggingar.is/lausar-lodir-i-350-metra-haed/?utm_source=rss&utm_medium=rss&utm_campaign=lausar-lodir-i-350-metra-haed",
+  "title": "Lausar lóðir í 350 metra hæð",
+  "sum": "Lausar lóðir í 350 metra hæð Kynning stendur yfir í skipulagsgáttinni á breyttu deiliskipulagi fyrir Þeistareykjavirkjun í Þingeyjarsveit. Deiliskipulagið gerir ráð fyrir sex nýjum iðnaðarlóðum þar sem fyrirtæki geta nýtt innviði og auðlind",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-21T18:36:07.280249+00:00",
+  "id": 11
+ },
+ "71ff8c95e989456a": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Vegagerðin (verkkaupi)"
+  ],
+  "status": "Skipulag",
+  "src": "Bæjarins besta – Vestfirðir",
+  "date": "2026-12-21",
+  "url": "https://bb.is/2026/12/arsskyrsla-vegagerdarinnar-fyrir-arid-2025-er-komin-ut/",
+  "title": "Ársskýrsla Vegagerðarinnar fyrir árið 2025 er komin út",
+  "sum": "Í skýrslunni er farið yfir fjölbreytta starfsemi stofnunarinnar, helstu framkvæmdir og verkefni ársins auk þess sem gerð er grein fyrir fjármálum, rekstri og þróun samgangna á Íslandi. Þar segir að árið 2025 hafi verið viðburðaríkt hjá Vega",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-21T18:36:07.280249+00:00",
+  "id": 12
+ },
+ "5ea53d5de05927e0": {
+  "region": "Landið allt",
+  "type": "Atvinna",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "Bæjarins besta – Vestfirðir",
+  "date": "2026-12-21",
+  "url": "https://bb.is/2026/12/isafjardarbaer-samningur-vid-fjallabol-samthykktur/",
+  "title": "Ísafjarðarbær: samningur við Fjallaból samþykktur",
+  "sum": "Bæjarstjórn Ísafjarðarbæjar samþykkti í síðustu viku samning við Fjallaból ehf vegna lóðaúthlutunar vegna fyrirhugaðrar uppbyggingar lauga, hótels og heilsuræktarstöðvar við Hauganes ásamt verk og hönnunaráætlun. Jafnframt var lagt fram min",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-21T18:36:07.280249+00:00",
+  "id": 13
  }
 }
