@@ -38086,5 +38086,47 @@
   "tsort": "",
   "first_seen": "2026-12-22T16:28:27.939861+00:00",
   "id": 19
+ },
+ "29158ae2ff0cd32a": {
+  "region": "Austurland",
+  "type": "Atvinna",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "mbl.is – innlent",
+  "date": "2026-12-22",
+  "url": "https://www.mbl.is/frettir/innlent/2026/12/22/vilja_gagnaver_i_fjardabyggd_50_100_storf/",
+  "title": "Vilja gagnaver í Fjarðabyggð: 50-100 störf",
+  "sum": "Fjarðabyggð og Arctic Data Interconnection ehf. hafa undirritað viljayfirlýsingu um uppbyggingu allt að 60 megavatta gagnavers í sveitarfélaginu.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-22T19:49:47.524549+00:00",
+  "id": 1
+ },
+ "fa046607bb729b1e": {
+  "region": "Austurland",
+  "type": "Atvinna",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "Vísir – allt",
+  "date": "2026-12-22",
+  "url": "https://www.visir.is/g/20262981495d/stefna-ad-uppbyggingu-gagnavers",
+  "title": "Stefna að upp­byggingu gagnavers",
+  "sum": "Fjarðabyggð og Arctic Interconnection ehf. (ADI) undirrituðu í dag viljayfirlýsingu um uppbyggingu allt að 60 megavatta (MW) gagnavers í Fjarðabyggð.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-22T19:49:47.524549+00:00",
+  "id": 2
  }
 }
