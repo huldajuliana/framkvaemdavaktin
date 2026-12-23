@@ -38128,5 +38128,216 @@
   "tsort": "",
   "first_seen": "2026-12-22T19:49:47.524549+00:00",
   "id": 2
+ },
+ "aad764a8f15f80f4": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "mbl.is – innlent",
+  "date": "2026-12-23",
+  "url": "https://www.mbl.is/frettir/innlent/2026/12/23/enn_morgum_spurningum_osvarad/",
+  "title": "Enn mörgum spurningum ósvarað",
+  "sum": "Formaður stjórnskipunar- og eftirlitsnefndar segir samstöðu í nefndinni um frekari upplýsingaöflun vegna starfsloka Harðar Arnarsonar hjá Landsvirkjun.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-23T16:16:07.581602+00:00",
+  "id": 1
+ },
+ "fc7fe295b406f87d": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "mbl.is – viðskipti",
+  "date": "2026-12-22",
+  "url": "https://www.mbl.is/vidskipti/frettir/2026/12/22/vilja_frekari_gogn_um_starfslok_hardar_og_radningu_/",
+  "title": "Vilja frekari gögn um starfslok Harðar og ráðningu Ástu",
+  "sum": "Fjórðungur nefndarmanna í stjórnskipunar- og eftirlitsnefnd Alþingis samþykkti í dag að beina 43 spurningum til fjármála- og efnahagsráðuneytisins vegna málefna Landsvirkjunar og óska eftir frekari gögnum.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-23T16:16:07.581602+00:00",
+  "id": 10
+ },
+ "6945c71f2468c8b3": {
+  "region": "Vestfirðir",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Vegagerðin (verkkaupi)"
+  ],
+  "status": "Útboð",
+  "src": "Vísir – allt",
+  "date": "2026-12-23",
+  "url": "https://www.visir.is/g/20262981916d/samthykkir-tilbod-i-lokaafanga-vegagerdar-um-gufudalssveit",
+  "title": "Sam­þykkir til­boð í loka­á­fanga vega­gerðar um Gufu­dals­sveit",
+  "sum": "Vegagerðin samþykkti í dag að ganga að síðara tilboði ÞG-verktaka í lokaáfanga Vestfjarðavegar um Gufudalssveit. Þar með sér fyrir endann á einhverri umdeildustu vegagerð á Íslandi, sem jafnan er kennd við Teigsskóg.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-23T16:16:07.581602+00:00",
+  "id": 2
+ },
+ "08e53bc5a75a1ef1": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Vegagerðin (verkkaupi)"
+  ],
+  "status": "Skipulag",
+  "src": "Vísir – allt",
+  "date": "2026-12-23",
+  "url": "https://www.visir.is/g/20262981817d/gaetu-hafid-gerd-miklubrautarganga-thremur-arum-fyrr",
+  "title": "Gætu hafið gerð Miklu­brautar­ganga þremur árum fyrr",
+  "sum": "Innviðaráðuneytið telur að framkvæmdir við Miklubrautargöng geti hafist árið 2030, þremur árum fyrr en Betri samgöngur gera ráð fyrir. Vegagerðin vill forðast að unnið sé við göngin og Sæbrautarstokk á sama tíma vegna áhrifa á umferð.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-23T16:16:07.581602+00:00",
+  "id": 3
+ },
+ "e685ff4f935cb668": {
+  "region": "Vestfirðir",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "ÞG verk",
+   "Vegagerðin (verkkaupi)"
+  ],
+  "status": "Í byggingu",
+  "src": "RÚV – fréttir",
+  "date": "2026-12-23",
+  "url": "https://www.ruv.is/frettir/innlent/2026-12-23-vegagerdin-tekur-tilbodi-thg-verk-i-bru-yfir-djupafjord-496822/",
+  "title": "Vegagerðin tekur tilboði ÞG Verk í brú yfir Djúpafjörð",
+  "sum": "Vegagerðin ætlar að taka tilboði ÞG Verk í byggingu nýrrar brúar yfir Djúpafjörð á sunnanverðum Vestfjörðum. Þetta er síðasti hluti í umfangsmiklum vegbótum í Gufudalssveit.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-23T16:16:07.581602+00:00",
+  "id": 4
+ },
+ "a872c76af41649bb": {
+  "region": "Austurland",
+  "type": "Atvinna",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "RÚV – fréttir",
+  "date": "2026-12-23",
+  "url": "https://www.ruv.is/frettir/innlent/2026-12-23-vilyrdi-liggi-fyrir-um-orku-i-gagnaver-a-reydarfirdi-496800/",
+  "title": "Vilyrði liggi fyrir um orku í gagnaver á Reyðarfirði",
+  "sum": "Félag í eigu bresks fjárfestis vill byggja gagnaver á Reyðarfirði og Fjarðabyggð hyggst úthluta lóð undir starfsemina. Formaður bæjarráðs segir vilyrði liggja fyrir um rafmagn fyrir gagnaverið.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-23T16:16:07.581602+00:00",
+  "id": 5
+ },
+ "639fa7d54b7b4b42": {
+  "region": "Suðurland",
+  "type": "Íbúðir",
+  "scale": "Miðlungs",
+  "scaleFig": "27 íbúðir",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Verklok",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-23",
+  "url": "https://byggingar.is/sa-smidar-ehf-reisa-27-ibuda-fjolbylishus-i-vestmannaeyjum/?utm_source=rss&utm_medium=rss&utm_campaign=sa-smidar-ehf-reisa-27-ibuda-fjolbylishus-i-vestmannaeyjum",
+  "title": "SA smíðar ehf. reisa 27 íbúða fjölbýlishús í Vestmannaeyjum",
+  "sum": "SA smíðar ehf. reisa 27 íbúða fjölbýlishús í Vestmannaeyjum Framkvæmdir við nýtt 27 íbúða fjölbýlishús við Áshamar 77 í Vestmannaeyjum eru vel á veg komnar. Áætlað er að uppsteypu hússins ljúki í byrjun mars 2027 og að framkvæmdum verði að ",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-23T16:16:07.581602+00:00",
+  "id": 6
+ },
+ "c772e3b9d250eb1c": {
+  "region": "Höfuðborgarsvæðið",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Hafnar",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-23",
+  "url": "https://byggingar.is/framkvaemdir-halda-afram-a-fannborgarreit-milli-jola-og-nyars/?utm_source=rss&utm_medium=rss&utm_campaign=framkvaemdir-halda-afram-a-fannborgarreit-milli-jola-og-nyars",
+  "title": "Framkvæmdir halda áfram á Fannborgarreit milli jóla og nýárs",
+  "sum": "Framkvæmdir halda áfram á Fannborgarreit milli jóla og nýárs Jarðvinna vegna uppbyggingar nýs miðbæjar á Fannborgarreit í Kópavogi gengur ágætlega samkvæmt upplýsingum frá Mannverki. Áfram verður unnið við boranir og sprengingar milli jóla ",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-23T16:16:07.581602+00:00",
+  "id": 7
+ },
+ "b40bf78266c689a5": {
+  "region": "Suðurland",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Verklok",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-23",
+  "url": "https://byggingar.is/gervigrasvollur-i-hveragerdi-kostar-taepar-550-milljonir-krona/?utm_source=rss&utm_medium=rss&utm_campaign=gervigrasvollur-i-hveragerdi-kostar-taepar-550-milljonir-krona",
+  "title": "Gervigrasvöllur í Hveragerði kostar tæpar 550 milljónir króna",
+  "sum": "Gervigrasvöllur í Hveragerði kostar tæpar 550 milljónir króna Framkvæmdum við nýjan gervigrasvöll í Hveragerði er að mestu lokið og er áætlaður heildarkostnaður við verkefnið 548,6 milljónir króna, samkvæmt samantekt Hveragerðisbæjar. Framk",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-23T16:16:07.581602+00:00",
+  "id": 8
+ },
+ "ea7ee3caef43ec33": {
+  "region": "Landið allt",
+  "type": "Íbúðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "Bæjarins besta – Vestfirðir",
+  "date": "2026-12-23",
+  "url": "https://bb.is/2026/12/strandabyggd-12-m-kr-i-auknar-framkvaemdir-a-arinu/",
+  "title": "Strandabyggð: 12 m.kr. í auknar framkvæmdir á árinu",
+  "sum": "Sveitarstjórn Strandabyggðar samþykkti á síðasta fundi sínum viðauka við fjárhagsáætlun 2026 og jók við framkvæmdir um 12 m.kr. vegna nýrrar rafmagnstöflu í leikskóla, viðgerðar á hitakatli og annarra endurbóta í íþróttamiðstöð og rofvarnar",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-23T16:16:07.581602+00:00",
+  "id": 9
  }
 }
