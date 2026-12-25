@@ -38570,5 +38570,68 @@
   "tsort": "2026-09",
   "first_seen": "2026-12-24T16:07:25.725183+00:00",
   "id": 9
+ },
+ "037d3a57083cdeec": {
+  "region": "Suðurland",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "mbl.is – innlent",
+  "date": "2026-12-25",
+  "url": "https://www.mbl.is/frettir/innlent/2026/12/25/hradid_birtist_undan_hrauninu_i_vestmannaeyjum/",
+  "title": "Hraðið birtist undan hrauninu í Vestmannaeyjum",
+  "sum": "Við framkvæmdir við byggingu nýrrar spennistöðvar fyrir Ísfélagið í Vestmannaeyjum komu undan hrauni rústir gömlu Hraðfrystistöðvarinnar í Eyjum.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-25T16:13:24.105691+00:00",
+  "id": 1
+ },
+ "77d26ecc1202ec24": {
+  "region": "Norðurland eystra",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "RÚV – fréttir",
+  "date": "2026-12-25",
+  "url": "https://www.ruv.is/frettir/innlent/2026-12-25-bakkavik-i-samningsvidraedum-um-kaup-a-raforku-a-bakka-496783/",
+  "title": "Bakkavík í samningsviðræðum um kaup á raforku á Bakka",
+  "sum": "Landeldisfyrirtækið Bakkavík er skrefi nær því að byggja upp umfangsmikið laxeldi á Bakka við Húsavík. Viðræður standa yfir við Landsvirkjun um raforkukaup. Mikil samkeppni er um þá raforku sem áður var nýtt í kísilveri PCC á Bakka.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-25T16:13:24.105691+00:00",
+  "id": 2
+ },
+ "dbd32722172e3c0b": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "RÚV – fréttir",
+  "date": "2026-12-25",
+  "url": "https://www.ruv.is/frettir/innlent/2026-12-25-lokad-um-oxnadalsheidi-og-olafsfjardarmula-496906/",
+  "title": "Lokað um Öxnadalsheiði og Ólafsfjarðarmúla",
+  "sum": "Lokað hefur verið fyrir umferð um Öxnadalsheiði og verið er að kanna aðstæður þar. Þetta kemur fram á vef Vegagerðarinnar, umferðin.is . Gular veðurviðvaranir eru víða í gildi á Norður- og Austurlandi.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-25T16:13:24.105691+00:00",
+  "id": 3
  }
 }
