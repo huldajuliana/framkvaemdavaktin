@@ -38633,5 +38633,132 @@
   "tsort": "",
   "first_seen": "2026-12-25T16:13:24.105691+00:00",
   "id": 3
+ },
+ "4762f58d23ff9f36": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "mbl.is – innlent",
+  "date": "2026-12-26",
+  "url": "https://www.mbl.is/frettir/innlent/2026/12/26/vetrarfaeri_a_flestum_vegum/",
+  "title": "Vetrarfæri á flestum vegum",
+  "sum": "Slæmt veður er væntanlegt í nótt, þá sérstaklega á fjallavegum að sögn G. Péturs Matthíassonar upplýsingafulltrúa Vegagerðarinnar, og hvetur hann þá sem hafa ferðalög í hyggju að fylgjast vel með á umferdin.is.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-26T15:30:29.057753+00:00",
+  "id": 1
+ },
+ "d12302d1d85cc047": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Veitur (verkkaupi)"
+  ],
+  "status": "Skipulag",
+  "src": "mbl.is – innlent",
+  "date": "2026-12-25",
+  "url": "https://www.mbl.is/frettir/innlent/2026/12/25/aetla_ad_tvofalda_flutningsgetuna/",
+  "title": "Ætla að tvöfalda flutningsgetuna",
+  "sum": "Veitur hyggjast leggja nýja um 24 kílómetra langa hitaveituæð frá Nesjavallavirkjun að Reynisvatnsheiði.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-26T15:30:29.057753+00:00",
+  "id": 6
+ },
+ "64fcd5344c98ab13": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "Vísir – allt",
+  "date": "2026-12-26",
+  "url": "https://www.visir.is/g/20262982419d/-leidindavedur-og-vetrarfaerd-vida",
+  "title": "„Leiðinda­veður“ og vetrarfærð víða",
+  "sum": "Vetrarfærð og hálka er víða á landinu, segir G. Pétur Matthíasson, upplýsingafulltrúi Vegagerðarinnar, sem bendir vegfarendum á að fylgjast vel með spám. Von sé á leiðindaveðri í kvöld og í nótt.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-26T15:30:29.057753+00:00",
+  "id": 2
+ },
+ "b2e6bc9973626b04": {
+  "region": "Landið allt",
+  "type": "Íbúðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "Vísir – allt",
+  "date": "2026-12-26",
+  "url": "https://www.visir.is/g/20262982408d/s-p-byst-vid-auknum-vanskilum-og-aframhaldandi-laekkun-raunverds-ibuda",
+  "title": "S&P býst við auknum van­skilum og áfram­haldandi lækkun raun­verðs í­búða",
+  "sum": "Langvarandi háir vextir, mikill fjöldi óseldra nýbygginga og hár fjármögnunarkostnaður eru farnir að segja til sín í útlánasöfnum íslensku bankanna, að sögn S&P Global Ratings, sem spáir því að útlánatap þeirra verði meira en tvöfalt hærra ",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-26T15:30:29.057753+00:00",
+  "id": 3
+ },
+ "0d368d60421ceb39": {
+  "region": "Vestfirðir",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "4,6 km",
+  "verk": [
+   "ÞG verk",
+   "Vegagerðin (verkkaupi)"
+  ],
+  "status": "Útboð",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-26",
+  "url": "https://byggingar.is/tilbodi-thg-verk-i-bru-yfir-djupafjord-tekid/?utm_source=rss&utm_medium=rss&utm_campaign=tilbodi-thg-verk-i-bru-yfir-djupafjord-tekid",
+  "title": "Tilboði ÞG Verk í brú yfir Djúpa­fjörð tekið",
+  "sum": "Tilboði ÞG Verk í brú yfir Djúpa­fjörð tekið Vegagerðin hefur ákveðið að ganga til samninga við ÞG Verk um byggingu 210 m langrar brúar yfir Djúpafjörð í Gufudalssveit ásamt 4,6 km vegar. Niðurstaðan liggur fyrir að loknum samkeppnisviðræðu",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-26T15:30:29.057753+00:00",
+  "id": 4
+ },
+ "4570b4aeec9c7332": {
+  "region": "Vesturland",
+  "type": "Íbúðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Í byggingu",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-26",
+  "url": "https://byggingar.is/framkvaemdir-hafnar-vid-nytt-ibudahverfi-i-melahverfi/?utm_source=rss&utm_medium=rss&utm_campaign=framkvaemdir-hafnar-vid-nytt-ibudahverfi-i-melahverfi",
+  "title": "Framkvæmdir hafnar við nýtt íbúðahverfi í Melahverfi",
+  "sum": "Framkvæmdir hafnar við nýtt íbúðahverfi í Melahverfi Framkvæmdir eru hafnar við uppbyggingu nýrrar íbúðabyggðar við Urðarmel í Melahverfi í Hvalfjarðarsveit. Um er að ræða þriðja áfanga Melahverfis sem mun rísa austan við núverandi byggð. G",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-26T15:30:29.057753+00:00",
+  "id": 5
  }
 }
