@@ -38760,5 +38760,89 @@
   "tsort": "",
   "first_seen": "2026-12-26T15:30:29.057753+00:00",
   "id": 5
+ },
+ "12ca036abfbe739a": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "Vísir – allt",
+  "date": "2026-12-27",
+  "url": "https://www.visir.is/g/20262982606d/olafur-truir-jacobsen-hann-ser-bara-thad-sem-er-beint-fyrir-framan-hann-",
+  "title": "Ólafur trúir Jacobsen: „Hann sér bara það sem er beint fyrir framan hann“",
+  "sum": "Ólafur Stefánsson segist taka mark á þjálfara Danmerkur sem telur Íslendinga veita Dönum mesta samkeppni um heimsmeistaratitilinn í handbolta í janúar.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-27T15:51:00.061637+00:00",
+  "id": 1
+ },
+ "8dffac4127e11311": {
+  "region": "Höfuðborgarsvæðið",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Útboð",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-27",
+  "url": "https://byggingar.is/nlsh-auglysir-utbod-vegna-fragangs-a-husi-heilbrigdisvisindasvids-haskola-islands/?utm_source=rss&utm_medium=rss&utm_campaign=nlsh-auglysir-utbod-vegna-fragangs-a-husi-heilbrigdisvisindasvids-haskola-islands",
+  "title": "18.02.2027 NLSH auglýsir útboð vegna frágangs á húsi Heilbrigðisvísindasviðs Háskóla Íslands",
+  "sum": "NLSH auglýsir útboð vegna frágangs á húsi Heilbrigðisvísindasviðs Háskóla Íslands Nýr Landspítali ohf. (NLSH) hefur auglýst almennt útboð vegna áframhaldandi framkvæmda við hús Heilbrigðisvísindasviðs Háskóla Íslands á Landspítalasvæðinu vi",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-27T15:51:00.061637+00:00",
+  "id": 2
+ },
+ "0e9e538389bff4a8": {
+  "region": "Norðurland vestra",
+  "type": "Atvinna",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-27",
+  "url": "https://byggingar.is/aukin-velta-en-minni-hagnadur/?utm_source=rss&utm_medium=rss&utm_campaign=aukin-velta-en-minni-hagnadur",
+  "title": "Aukin velta en minni hagnaður",
+  "sum": "Aukin velta en minni hagnaður Félagið kom m.a. að stækkun gagnavers Borealis Data Center á Blönduósi og tók þátt í uppbyggingu sjöunda orkuversins í Svartsengi. Rafverktakafyrirtækið Rafal hagnaðist um 178 milljónir króna í fyrra, samanbori",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-27T15:51:00.061637+00:00",
+  "id": 3
+ },
+ "5d17bd1197d6e48f": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-27",
+  "url": "https://byggingar.is/aforma-300-milljona-krona-framkvaemdir-vid-grundarfjardarhofn-arid-2027/?utm_source=rss&utm_medium=rss&utm_campaign=aforma-300-milljona-krona-framkvaemdir-vid-grundarfjardarhofn-arid-2027",
+  "title": "Áforma 300 milljóna króna framkvæmdir við Grundarfjarðarhöfn árið 2027",
+  "sum": "Áforma 300 milljóna króna framkvæmdir við Grundarfjarðarhöfn árið 2027 Stefnt er að umfangsmiklum gatna- og veituframkvæmdum á hafnarsvæði Grundarfjarðar á árinu 2027. Samanlögð fjárfesting Grundarfjarðarhafnar, Veitna og Olíudreifingar gæt",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-27T15:51:00.061637+00:00",
+  "id": 4
  }
 }
