@@ -38844,5 +38844,47 @@
   "tsort": "",
   "first_seen": "2026-12-27T15:51:00.061637+00:00",
   "id": 4
+ },
+ "7808da11f2b64402": {
+  "region": "Norðurland eystra",
+  "type": "Atvinna",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "mbl.is – innlent",
+  "date": "2026-12-27",
+  "url": "https://www.mbl.is/frettir/innlent/2026/12/27/myndir_skogarbadahotelid_rykur_upp/",
+  "title": "Myndir: Skógarbaðahótelið rýkur upp",
+  "sum": "Framkvæmdir ganga smurt fyrir sig við Skógarböðin á Akureyri en þar er verið að reisa stærðarinnar hótel sem stefnt er á að opni í september á næsta ári.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-27T18:21:52.146443+00:00",
+  "id": 1
+ },
+ "ddca244f6564be87": {
+  "region": "Landið allt",
+  "type": "Íbúðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "Vísir – allt",
+  "date": "2026-12-27",
+  "url": "https://www.visir.is/g/20262982672d/island-i-rongu-samhengi",
+  "title": "Ís­land í röngu sam­hengi",
+  "sum": "Egill Almar Ágústsson skrifaði á Vísi 23. desember að Ísland sé í stöðnun. „Ísland er í stöðnun, og hefur verið það í langan tíma,“ segir hann. Þessi ummæli vöktu furðu mína, þar sem síðustu tíu ár hafa um 26.700 nýjar íbúðir verið byggðar ",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-27T18:21:52.146443+00:00",
+  "id": 2
  }
 }
