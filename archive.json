@@ -38886,5 +38886,299 @@
   "tsort": "",
   "first_seen": "2026-12-27T18:21:52.146443+00:00",
   "id": 2
+ },
+ "82e526e18f0145ea": {
+  "region": "Landið allt",
+  "type": "Íbúðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Í byggingu",
+  "src": "mbl.is – innlent",
+  "date": "2026-12-28",
+  "url": "https://www.mbl.is/frettir/innlent/2026/12/28/arion_tekur_yfir_umdeilda_turninn/",
+  "title": "Arion tekur yfir umdeilda turninn",
+  "sum": "Arion banki hefur tekið yfir hótelturninn sem hefur verið í byggingu við Skúlagötu undanfarin ár. Dótturfélög í eigu bankans hafa eignast bygginguna og aðliggjandi íbúðabyggingu.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-28T19:44:15.011795+00:00",
+  "id": 1
+ },
+ "73998d720b8311d7": {
+  "region": "Landið allt",
+  "type": "Atvinna",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "mbl.is – innlent",
+  "date": "2026-12-28",
+  "url": "https://www.mbl.is/frettir/innlent/2026/12/28/aforma_byggingu_100_herbergja_hotels/",
+  "title": "Áforma byggingu 100 herbergja hótels",
+  "sum": "Bæjarstjórn Ísafjarðarbæjar hefur samþykkt samning við Fjallaból ehf. vegna fyrirhugaðrar uppbyggingar á Hauganesi í Skutulsfirði. Áform eru um byggingu allt að 100 herbergja hótels, baðlauga og heilsuræktarstöðvar á svæðinu.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-28T19:44:15.011795+00:00",
+  "id": 2
+ },
+ "f15b0be150ab264a": {
+  "region": "Höfuðborgarsvæðið",
+  "type": "Atvinna",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "Vísir – allt",
+  "date": "2026-12-28",
+  "url": "https://www.visir.is/g/20262983113d/taka-yfir-turninn-fyrir-niu-milljarda-krona",
+  "title": "Taka yfir turninn fyrir níu milljarða króna",
+  "sum": "Dótturfélag Arion banka hefur tekið yfir hótelturninn við Skúlagötu í Reykjavík og hyggst klára framkvæmdir. Yfirtökuverð nam níu milljörðum króna. Bankinn segir að byggingin þarfnist töluverðra endurbóta vegna vatnsskemmda.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-28T19:44:15.011795+00:00",
+  "id": 3
+ },
+ "e2ecaaf6ffbf80aa": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "Vísir – allt",
+  "date": "2026-12-28",
+  "url": "https://www.visir.is/g/20262982976d/rikisstjorn-sem-skattleggur-byggingaridnadinn-yfir-tholmork",
+  "title": "Ríkis­stjórn sem skattleggur byggingar­iðnaðinn yfir þolmörk",
+  "sum": "Á sama tíma og íslenskur byggingariðnaður glímir við vaxandi atvinnuleysi, stöðnun framkvæmda, háa vexti og viðvarandi húsnæðisvanda kýs ríkisstjórn Samfylkingarinnar, Viðreisnar og Flokks fólksins að auka skattheimtu á greinina.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-28T19:44:15.011795+00:00",
+  "id": 4
+ },
+ "b76b341a285cf32e": {
+  "region": "Landið allt",
+  "type": "Íbúðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "Vísir – allt",
+  "date": "2026-12-28",
+  "url": "https://www.visir.is/g/20262982781d/ibudakaupendur-latnir-nidurgreida-rikisstyrktar-hallir-a-bestu-stodum-borgarinnar",
+  "title": "Íbúðakaupendur látnir niður­greiða ríkisstyrktar hallir á bestu stöðum borgarinnar",
+  "sum": "Í grein sinni „Séreignarstefnan“ þann 19. desember sl. málar Ragnar Þór Ingólfsson félags- og húsnæðismálaráðherra upp svart-hvíta mynd af íslenskum húsnæðismarkaði.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-28T19:44:15.011795+00:00",
+  "id": 5
+ },
+ "2a34f226d68e838b": {
+  "region": "Landið allt",
+  "type": "Atvinna",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Hafnar",
+  "src": "RÚV – fréttir",
+  "date": "2026-12-28",
+  "url": "https://www.ruv.is/frettir/innlent/2026-12-28-arion-banki-hefur-tekid-yfir-turninn-497121/",
+  "title": "Arion banki hefur tekið yfir turninn",
+  "sum": "Arion banki hefur tekið yfir hinn ókláraða hótelturn við Skúlagötu og verða framkvæmdir hafnar á ný.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-28T19:44:15.011795+00:00",
+  "id": 6
+ },
+ "605d17107c959ce2": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "RÚV – fréttir",
+  "date": "2026-12-28",
+  "url": "https://www.ruv.is/frettir/innlent/2026-12-28-faert-milli-landshluta-en-folki-radlagt-ad-fresta-ferdalogum-497116/",
+  "title": "Fært milli landshluta en fólki ráðlagt að fresta ferðalögum",
+  "sum": "Þjóðvegur 1 um Holtavörðuheiði var lokaður síðdegis í dag og hjáleið um Bröttubrekku sömuleiðis. Það er nú búið að opna báða vegina. Upplýsingafulltrúi Vegagerðarinnar segir skynsamlegt að fresta ferðalögum þangað til veðrið gengur yfir.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-28T19:44:15.011795+00:00",
+  "id": 7
+ },
+ "b1518900dec71d60": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "RÚV – fréttir",
+  "date": "2026-12-28",
+  "url": "https://www.ruv.is/frettir/innlent/2026-12-28-gagnrynir-skattabreytingar-sem-auka-byggingarkostnad-496869/",
+  "title": "Gagnrýnir skattabreytingar sem auka byggingarkostnað",
+  "sum": "Segja má að auknir skattar verði teknir af nýbyggingum húsa á nýju ári. Fasteignasali fullyrðir að byggingarkostnaður geti aukist um 3%.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-28T19:44:15.011795+00:00",
+  "id": 8
+ },
+ "d8c5a17ba8a8a781": {
+  "region": "Suðurland",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Útboð",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-28",
+  "url": "https://byggingar.is/storframkvaemdir-vid-hvammsvirkjun-fram-undan-tilbod-opnud-naesta-vor/?utm_source=rss&utm_medium=rss&utm_campaign=storframkvaemdir-vid-hvammsvirkjun-fram-undan-tilbod-opnud-naesta-vor",
+  "title": "Stórframkvæmdir við Hvammsvirkjun fram undan – tilboð opnuð næsta vor",
+  "sum": "Stórframkvæmdir við Hvammsvirkjun fram undan – tilboð opnuð næsta vor Stefnt er að því að framkvæmdir við helstu mannvirki Hvammsvirkjunar hefjist á árinu 2027. Framkvæmdirnar hafa verið boðnar út á alþjóðlegum markaði og er fyrirhugað að o",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-28T19:44:15.011795+00:00",
+  "id": 9
+ },
+ "da06654244dd4b32": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Útboð",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-28",
+  "url": "https://byggingar.is/landsvirkjun-kallar-eftir-haefum-verktokum-vegna-endurbota-a-lokubunadi/?utm_source=rss&utm_medium=rss&utm_campaign=landsvirkjun-kallar-eftir-haefum-verktokum-vegna-endurbota-a-lokubunadi",
+  "title": "26.01.2027 Landsvirkjun kallar eftir hæfum verktökum vegna endurbóta á lokubúnaði",
+  "sum": "Landsvirkjun kallar eftir hæfum verktökum vegna endurbóta á lokubúnaði Landsvirkjun hefur auglýst eftir verktökum til þátttöku í gagnvirku innkaupakerfi (DPS) vegna viðhalds og endurbóta á inntaksgeiralokum í vatnsaflsstöðvum fyrirtækisins.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-28T19:44:15.011795+00:00",
+  "id": 10
+ },
+ "4735c88754530024": {
+  "region": "Höfuðborgarsvæðið",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Útboð",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-28",
+  "url": "https://byggingar.is/nyr-landspitali-oskar-eftir-bim-stjora/?utm_source=rss&utm_medium=rss&utm_campaign=nyr-landspitali-oskar-eftir-bim-stjora",
+  "title": "Nýr Landspítali óskar eftir BIM-stjóra",
+  "sum": "Nýr Landspítali óskar eftir BIM-stjóra Nýr Landspítali ohf. (NLSH) hefur auglýst eftir BIM-stjóra til að leiða vinnu við upplýsingalíkön og efla verkefnastjórn á sviði hönnunar og framkvæmda. Upplýsingalíkön mannvirkja (BIM – Building Infor",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-28T19:44:15.011795+00:00",
+  "id": 11
+ },
+ "787bdcb0347129db": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Útboð",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-28",
+  "url": "https://byggingar.is/aros-pipulagnir-oskar-eftir-pipara-til-starfa/?utm_source=rss&utm_medium=rss&utm_campaign=aros-pipulagnir-oskar-eftir-pipara-til-starfa",
+  "title": "Árós Pípulagnir óskar eftir pípara til starfa",
+  "sum": "Árós Pípulagnir óskar eftir pípara til starfa Árós Pípulagnir hefur auglýst eftir pípara eða einstaklingi með reynslu af pípulögnum til starfa við fjölbreytt verkefni á sviði mannvirkjagerðar og þjónustu við fyrirtæki og stofnanir. Um er að",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-28T19:44:15.011795+00:00",
+  "id": 12
+ },
+ "085b21312d33d32e": {
+  "region": "Suðurland",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "Dagskráin – Suðurland",
+  "date": "2026-12-28",
+  "url": "https://www.dfs.is/frettir/frett/soguleg-hus-i-mjolkurbushverfisinu-gamla-vikja-fyrir-nybyggingum/",
+  "title": "Söguleg hús í Mjólkurbúshverfisinu gamla víkja fyrir nýbyggingum.",
+  "sum": "Mjólkurbú Flóamanna (MBF) tók til starfa í desember 1929. Með því var lagður grundvöllur að nýju hverfi, Mjólkurbúshverfinu á Selfossi. Mjólkurbúið var nýr vinnustaður sem laðaði til sín fólk, aðallega úr sveitum, og gaf því kost á að hefja",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-28T19:44:15.011795+00:00",
+  "id": 13
+ },
+ "9246aab806b3b6f6": {
+  "region": "Vestfirðir",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "Bæjarins besta – Vestfirðir",
+  "date": "2026-12-28",
+  "url": "https://bb.is/2026/12/flughalt-vida-a-vegum-a-vestfjordum/",
+  "title": "Flughált víða á vegum á Vestfjörðum",
+  "sum": "Flughált er víða á Vestfjörðum samkvæmt upplýsingum Vegagerðarinnar. Á það við um Djúpið, Gufudalssveit, Dýrafjörð og á Ströndum sunnan Hólmavíkur. Hálka eða snjóþekja er á flest öllum leiðum. Krapi er á Hálfdán og hálka á Þröskuldum. Þungf",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-28T19:44:15.011795+00:00",
+  "id": 14
  }
 }
