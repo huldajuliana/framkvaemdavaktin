@@ -39348,5 +39348,47 @@
   "tsort": "",
   "first_seen": "2026-12-29T16:56:40.649139+00:00",
   "id": 6
+ },
+ "58908ce1e675719e": {
+  "region": "Landið allt",
+  "type": "Íbúðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "mbl.is – innlent",
+  "date": "2026-12-29",
+  "url": "https://www.mbl.is/frettir/innlent/2026/12/29/veita_hlutdeildarlan_adur_en_ibudir_eru_tilbunar/",
+  "title": "Veita hlutdeildarlán áður en íbúðir eru tilbúnar",
+  "sum": "Stjórnvöld vilja greiða hlutdeildarlán inn í byggingarverkefni á Orkureit áður en íbúðirnar eru tilbúnar í því skyni að draga úr fjármagnskostnaði byggingaraðila og auka framboð á hagkvæmum íbúðum fyrir fyrstu kaupendur.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-29T20:39:12.461261+00:00",
+  "id": 1
+ },
+ "299bb0d3126e9602": {
+  "region": "Höfuðborgarsvæðið",
+  "type": "Íbúðir",
+  "scale": "Stór",
+  "scaleFig": "254 íbúðir",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-29",
+  "url": "https://byggingar.is/safir-og-stjornvold-taka-hondum-saman-um-byggingu-254-ibuda/?utm_source=rss&utm_medium=rss&utm_campaign=safir-og-stjornvold-taka-hondum-saman-um-byggingu-254-ibuda",
+  "title": "Safír og stjórnvöld taka höndum saman um byggingu 254 íbúða",
+  "sum": "Safír og stjórnvöld taka höndum saman um byggingu 254 íbúða Safír byggingar áforma byggingu 254 íbúða á Orkureit – að minnsta kosti 110 hlutdeildarlánaíbúðir. Ragnar Þór Ingólfsson, félags- og húsnæðismálaráðherra, og Húsnæðis-, mannvirkja-",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-29T20:39:12.461261+00:00",
+  "id": 2
  }
 }
