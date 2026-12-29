@@ -39222,5 +39222,131 @@
   "tsort": "",
   "first_seen": "2026-12-28T23:12:52.456104+00:00",
   "id": 2
+ },
+ "9ac531115df75043": {
+  "region": "Höfuðborgarsvæðið",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "mbl.is – innlent",
+  "date": "2026-12-29",
+  "url": "https://www.mbl.is/frettir/innlent/2026/12/29/framkvaemdir_teslu_a_lokastigi/",
+  "title": "Framkvæmdir Teslu á lokastigi",
+  "sum": "Framkvæmdir við nýjar höfuðstöðvar Teslu á Íslandi eru langt komnar og er stefnt að því að afhenda húsið í febrúar. Eignabyggð byggir húsið sem er í Borgahellu 6 í Hellnahrauni í Hafnarfirði. Bæjarbyggð er eigandi hússins en eignatengsl eru",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-29T16:56:40.649139+00:00",
+  "id": 1
+ },
+ "b15d3012cc52a397": {
+  "region": "Landið allt",
+  "type": "Íbúðir",
+  "scale": "Stór",
+  "scaleFig": "250 íbúðir",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "RÚV – fréttir",
+  "date": "2026-12-29",
+  "url": "https://www.ruv.is/frettir/innlent/2026-12-29-vilja-byggja-250-ibudir-a-orkureitnum-497203/",
+  "title": "Vilja byggja 250 íbúðir á Orkureitnum",
+  "sum": "Húsnæðismálaráðherra, HMS og Safír hafa undirritað viljayfirlýsingu vegna byggingar 250 íbúða á Orkureitnum. 110 íbúðir munu uppfylla skilyrði fyrir hlutdeildarláni.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-29T16:56:40.649139+00:00",
+  "id": 2
+ },
+ "7046fc7ba6c4901f": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Vegagerðin (verkkaupi)"
+  ],
+  "status": "Skipulag",
+  "src": "RÚV – fréttir",
+  "date": "2026-12-29",
+  "url": "https://www.ruv.is/frettir/innlent/2026-12-29-vedurvidvaranir-og-snjoflodahaetta-folk-a-ferdinni-hvatt-til-ad-fara-varlega-497190/",
+  "title": "Veðurviðvaranir og snjóflóðahætta: Fólk á ferðinni hvatt til að fara varlega",
+  "sum": "Veðurviðvaranir og snjóflóðahætta eru víða á landinu. Vegagerðin hvetur fólk til að fara varlega og ferðast þegar veður er skaplegt.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-29T16:56:40.649139+00:00",
+  "id": 3
+ },
+ "ec54b60c0ca23057": {
+  "region": "Landið allt",
+  "type": "Íbúðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-29",
+  "url": "https://byggingar.is/minni-vsk-endurgreidsla-haekkar-byggingarkostnad-um-aramot/?utm_source=rss&utm_medium=rss&utm_campaign=minni-vsk-endurgreidsla-haekkar-byggingarkostnad-um-aramot",
+  "title": "Minni VSK-endurgreiðsla hækkar byggingarkostnað um áramót",
+  "sum": "Minni VSK-endurgreiðsla hækkar byggingarkostnað um áramót Endurgreiðsluhlutfall virðisaukaskatts vegna vinnu við nýbyggingar, endurbætur og viðhald íbúðarhúsnæðis lækkar úr 35% í 20% þann 1. janúar 2027 samkvæmt lagabreytingu sem Alþingi sa",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-29T16:56:40.649139+00:00",
+  "id": 4
+ },
+ "72946fceea5ef199": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Stór",
+  "scaleFig": "11 ma.kr.",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-29",
+  "url": "https://byggingar.is/arion-banki-stydur-vid-11-milljarda-uppbyggingu-galtarhafnar/?utm_source=rss&utm_medium=rss&utm_campaign=arion-banki-stydur-vid-11-milljarda-uppbyggingu-galtarhafnar",
+  "title": "Arion banki styður við 11 milljarða uppbyggingu Galtarhafnar",
+  "sum": "Arion banki styður við 11 milljarða uppbyggingu Galtarhafnar Arion banki hefur undirritað lánasamninga við Skagastál og Galtarhöfn vegna fyrirhugaðrar uppbyggingar nýrrar djúpsjávarhafnar og atvinnusvæðis í landi Galtarlækjar í Hvalfirði. Á",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-29T16:56:40.649139+00:00",
+  "id": 5
+ },
+ "331e2dc136128b43": {
+  "region": "Landið allt",
+  "type": "Íbúðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-29",
+  "url": "https://byggingar.is/fleiri-leidir-ad-jafnvaegi/?utm_source=rss&utm_medium=rss&utm_campaign=fleiri-leidir-ad-jafnvaegi",
+  "title": "Fleiri leiðir að jafnvægi",
+  "sum": "Fleiri leiðir að jafnvægi Stjórnvöld eiga fleiri kosta völ en aukin stofnframlög og leigubremsu til að stuðla að aukinni íbúðauppbyggingu og lægri húsnæðiskostnaði. Stjórnvöld eiga fleiri kosta völ en aukin stofnframlög og leigubremsu til a",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-29T16:56:40.649139+00:00",
+  "id": 6
  }
 }
