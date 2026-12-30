@@ -39390,5 +39390,152 @@
   "tsort": "",
   "first_seen": "2026-12-29T20:39:12.461261+00:00",
   "id": 2
+ },
+ "7ebc92da82637017": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "mbl.is – innlent",
+  "date": "2026-12-30",
+  "url": "https://www.mbl.is/frettir/innlent/2026/12/30/vikurskardi_lokad_sokum_vedurs/",
+  "title": "Víkurskarði lokað sökum veðurs",
+  "sum": "Lokað hefur verið fyrir alla umferð um Víkurskarð vegna ófærðar, að því er fram kemur á vef Vegagerðarinnar.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-30T16:48:24.095730+00:00",
+  "id": 1
+ },
+ "9e7cee1f8333eecd": {
+  "region": "Vesturland",
+  "type": "Íbúðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "Vísir – allt",
+  "date": "2026-12-30",
+  "url": "https://www.visir.is/g/20262983702d/framtidin-bidur-thin-i-borgarbyggd",
+  "title": "Fram­tíðin bíður þín í Borgar­byggð",
+  "sum": "Það eru mjög spennandi tími fram undan í sveitarfélaginuBorgarbyggð. Hér er mikil uppbygging í gangi og með nýja lóða- og kynningarvef vekjum við athygli á öllum þeim fjölbreyttu kostum sem sveitarfélagið hefur upp á að bjóða. Hér eru nýjar",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-30T16:48:24.095730+00:00",
+  "id": 2
+ },
+ "3d2c405286f2b567": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Vegagerðin (verkkaupi)"
+  ],
+  "status": "Skipulag",
+  "src": "RÚV – fréttir",
+  "date": "2026-12-30",
+  "url": "https://www.ruv.is/frettir/innlent/2026-12-30-ovissustig-a-flateyrarvegi-497305/",
+  "title": "Óvissustig á Flateyrarvegi",
+  "sum": "Vegagerðin hefur lýst yfir óvissustigi á Flateyrarvegi vegna snjóflóðahættu. Vegir yfir Þröskulda og Steingrímsfjarðarheiði eru ófærir.",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-30T16:48:24.095730+00:00",
+  "id": 3
+ },
+ "7c1ccfaf87ce212d": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "RÚV – fréttir",
+  "date": "2026-12-30",
+  "url": "https://www.ruv.is/frettir/innlent/2026-12-30-seinni-hluti-arsins-esb-netognir-og-samfelagslegar-breytingar-497101/",
+  "title": "Seinni hluti ársins: ESB, netógnir og samfélagslegar breytingar",
+  "sum": "Í Kastljóssannál ársins 2026 var farið á hundavaði yfir helstu umfjöllunarefni ársins. Sigríður Arnardóttir stjórnendaráðgjafi og Ásta S. Fjeldsted, verðandi forstjóri Landsvirkjunar, greindu seinni helming ársins ásamt umsjónarmönnum Kastl",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-30T16:48:24.095730+00:00",
+  "id": 4
+ },
+ "40449bd46a932665": {
+  "region": "Höfuðborgarsvæðið",
+  "type": "Íbúðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Reykjavíkurborg (verkkaupi)"
+  ],
+  "status": "Skipulag",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-30",
+  "url": "https://byggingar.is/skiptar-skodanir-um-uppbyggingu-nys-ibudahverfis-i-ulfarsardal/?utm_source=rss&utm_medium=rss&utm_campaign=skiptar-skodanir-um-uppbyggingu-nys-ibudahverfis-i-ulfarsardal",
+  "title": "Skiptar skoðanir um uppbyggingu nýs íbúðahverfis í Úlfarsárdal",
+  "sum": "Skiptar skoðanir um uppbyggingu nýs íbúðahverfis í Úlfarsárdal Reykjavíkurborg hefur birt niðurstöður samráðs vegna fyrirhugaðrar uppbyggingar nýs íbúðahverfis í Höllum í Úlfarsárdal. Meðal helstu áhyggjuefna eru þéttleiki byggðar, fjöldi f",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-30T16:48:24.095730+00:00",
+  "id": 5
+ },
+ "c689f21ff7d22b2d": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "Bæjarins besta – Vestfirðir",
+  "date": "2026-12-30",
+  "url": "https://bb.is/2026/12/nytt-fyrirkomulag-afslattarkoda-loftbruar/",
+  "title": "Nýtt fyrir­komu­lag afsláttar­kóða Loft­brúar",
+  "sum": "Frá og með 5. janúar 2027 verða afsláttarkóðar Loftbrúar bundnir fastri krónutölu í stað þess að vera prósentutala (40%) af fargjaldi. Upphæðin verður 9.000 kr. fyrir hvern fluglegg eða 18.000 kr. fyrir ferð fram og til baka. Engar aðrar br",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-30T16:48:24.095730+00:00",
+  "id": 6
+ },
+ "946caa8f39cf41b7": {
+  "region": "Vestfirðir",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Vegagerðin (verkkaupi)"
+  ],
+  "status": "Skipulag",
+  "src": "Bæjarins besta – Vestfirðir",
+  "date": "2026-12-30",
+  "url": "https://bb.is/2026/12/lokadar-heidar-a-vestfjordum/",
+  "title": "Lokaðar heiðar á Vestfjörðum",
+  "sum": "Ófært er yfir Dynjandisheiði, Þröskuldum og Steingrímsfjarðarheiði og norður í Árneshrepp. Þæfingur er á Vatnsfjarðarháls en hálka eða snjóþekja er á flestum öðrum leiðum segir í tilkynningu frá Vegagerðinni nú í morgun. Súðavíkurhlíð er á ",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-30T16:48:24.095730+00:00",
+  "id": 7
  }
 }
