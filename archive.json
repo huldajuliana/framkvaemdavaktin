@@ -39537,5 +39537,110 @@
   "tsort": "",
   "first_seen": "2026-12-30T16:48:24.095730+00:00",
   "id": 7
+ },
+ "916d070f3ef93059": {
+  "region": "Norðurland eystra",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Vegagerðin (verkkaupi)"
+  ],
+  "status": "Skipulag",
+  "src": "Vísir – allt",
+  "date": "2026-12-31",
+  "url": "https://www.visir.is/g/20262984124d/vegir-opnast-med-morgninum",
+  "title": "Vegir opnast með morgninum",
+  "sum": "Holtavörðuheiði var opnuð í morgun en unnið var að mokstri á Mývatns- og Möðrudalsöræfum og Vopnafjarðarheiði skömmu fyrir átta. Vegagerðin gerir ráð fyrir að hægt verði að opna fleiri leiðir með morgninum og að veður verði til þess að vegi",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-31T16:58:03.889891+00:00",
+  "id": 1
+ },
+ "8df31ca31ac41fbe": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Vegagerðin (verkkaupi)"
+  ],
+  "status": "Útboð",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-31",
+  "url": "https://byggingar.is/vegagerdin-bydur-ut-endurnyjun-lysingar-i-breidadals-og-botnsheidargongum/?utm_source=rss&utm_medium=rss&utm_campaign=vegagerdin-bydur-ut-endurnyjun-lysingar-i-breidadals-og-botnsheidargongum",
+  "title": "02.02.2027 Vegagerðin býður út endurnýjun lýsingar í Breiðadals- og Botnsheiðargöngum",
+  "sum": "Vegagerðin býður út endurnýjun lýsingar í Breiðadals- og Botnsheiðargöngum Vegagerðin hefur auglýst útboð vegna endurnýjunar á inngangs- og aðlögunarlýsingu í Breiðadals- og Botnsheiðargöngum á Vestfjarðavegi, þjóðvegi nr. 60. Verkið felur ",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-31T16:58:03.889891+00:00",
+  "id": 2
+ },
+ "a217d1d53edaca44": {
+  "region": "Vestfirðir",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Vegagerðin (verkkaupi)"
+  ],
+  "status": "Útboð",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-31",
+  "url": "https://byggingar.is/vegagerdin-bydur-ut-endurnyjun-lysingar-i-bolungarvikurgongum/?utm_source=rss&utm_medium=rss&utm_campaign=vegagerdin-bydur-ut-endurnyjun-lysingar-i-bolungarvikurgongum",
+  "title": "02.02.2027 Vegagerðin býður út endurnýjun lýsingar í Bolungarvíkurgöngum",
+  "sum": "Vegagerðin býður út endurnýjun lýsingar í Bolungarvíkurgöngum Vegagerðin hefur auglýst útboð vegna endurnýjunar á inngangs- og aðlögunarlýsingu í Bolungarvíkurgöngum á Djúpvegi, þjóðvegi nr. 61. Verkið felur í sér niðurtöku núverandi daglýs",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-31T16:58:03.889891+00:00",
+  "id": 3
+ },
+ "6771ff377bb2b8ef": {
+  "region": "Vesturland",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Verklok",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2026-12-31",
+  "url": "https://byggingar.is/nytt-ithrottahus-i-hvalfjardarsveit-tekid-i-notkun-i-januar/?utm_source=rss&utm_medium=rss&utm_campaign=nytt-ithrottahus-i-hvalfjardarsveit-tekid-i-notkun-i-januar",
+  "title": "Nýtt íþróttahús í Hvalfjarðarsveit tekið í notkun í janúar",
+  "sum": "Nýtt íþróttahús í Hvalfjarðarsveit tekið í notkun í janúar Ný íþróttamannvirki við Heiðarborg í Hvalfjarðarsveit verða tekin í notkun í áföngum á nýju ári. Íþróttakennsla grunnskólans hefst í nýja húsinu þriðjudaginn 5. janúar 2027. Þetta k",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-31T16:58:03.889891+00:00",
+  "id": 4
+ },
+ "3c76a438443ba555": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "Bæjarins besta – Vestfirðir",
+  "date": "2026-12-31",
+  "url": "https://bb.is/2026/12/kistuvogur-i-arnshreppi-hlytur-umhverfisverdlaun-ferdamalastofu-2026/",
+  "title": "Kistuvogur í Árnshreppi hlýtur umhverfisverðlaun Ferðamálastofu 2026",
+  "sum": "Fyrirtækið Stokkar og steinar sf. hlaut í ár Umhverfisverðlaun Ferðamálastofu árið 2026 fyrir uppbyggingu ferðamannastaðarins Kistuvogs við Trékyllisvík á Ströndum. Framkvæmdin fólst í gerð náttúrustígs úr staðarefnum og hófstilltri uppbygg",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2026-12-31T16:58:03.889891+00:00",
+  "id": 5
  }
 }
