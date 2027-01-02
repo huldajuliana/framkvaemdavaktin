@@ -39642,5 +39642,68 @@
   "tsort": "",
   "first_seen": "2026-12-31T16:58:03.889891+00:00",
   "id": 5
+ },
+ "e8f87f1a498518c1": {
+  "region": "Landið allt",
+  "type": "Atvinna",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "Vísir – allt",
+  "date": "2027-01-02",
+  "url": "https://www.visir.is/g/20272983588d/jardir-ordnar-of-dyrar-fyrir-saudfjarbuskap",
+  "title": "Jarðir orðnar of dýrar fyrir sauð­fjár­bú­skap",
+  "sum": "Jarðaverð á vinsælum ferðamannasvæðum er orðið það hátt að það stendur ekki lengur undir hefðbundnum landbúnaði. Sauðfjárbændur í Suðursveit segja sorglegt að sjá sveitasamfélagið víkja, hótel byggjast upp í staðinn og fjársterka aðila eign",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2027-01-02T15:58:10.215170+00:00",
+  "id": 1
+ },
+ "323c7ef43128ccf7": {
+  "region": "Landið allt",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Skipulag",
+  "src": "RÚV – fréttir",
+  "date": "2027-01-02",
+  "url": "https://www.ruv.is/frettir/menning-og-daegurmal/2027-01-02-framtidin-fortidin-og-arkitekturinn-i-dune-497076/",
+  "title": "Framtíðin, fortíðin og arkitektúrinn í Dune",
+  "sum": "Hvaða samsvörun má draga milli risastórs pýramída á hvolfi á ímyndaðri eyðimerkurplánetu og umdeilds veislusalar í Washington-borg?",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2027-01-02T15:58:10.215170+00:00",
+  "id": 2
+ },
+ "24fbf2bd4aa5be64": {
+  "region": "Norðurland vestra",
+  "type": "Innviðir",
+  "scale": "Miðlungs",
+  "scaleFig": "—",
+  "verk": [
+   "Óútboðið"
+  ],
+  "status": "Útboð",
+  "src": "byggingar.is – byggingarfréttir",
+  "date": "2027-01-02",
+  "url": "https://byggingar.is/menningarhus-a-saudarkroki-og-ithrottahus-a-hofsosi-utbod-fram-undan/?utm_source=rss&utm_medium=rss&utm_campaign=menningarhus-a-saudarkroki-og-ithrottahus-a-hofsosi-utbod-fram-undan",
+  "title": "Menningarhús á Sauðárkróki og íþróttahús á Hofsósi – útboð fram undan",
+  "sum": "Menningarhús á Sauðárkróki og íþróttahús á Hofsósi – útboð fram undan Stefnt er að því að bjóða út framkvæmdir við nýtt menningarhús á Sauðárkróki og nýtt íþróttahús á Hofsósi á næstu vikum, að sögn Magnúsar Barðdal sveitarstjóra Skagafjarð",
+  "tender": "",
+  "start": "",
+  "end": "",
+  "tsort": "",
+  "first_seen": "2027-01-02T15:58:10.215170+00:00",
+  "id": 3
  }
 }
